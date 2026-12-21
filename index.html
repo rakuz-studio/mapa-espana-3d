@@ -8,31 +8,28 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
   </head>
-  <body class="demo">
-    <header class="demo__cabecera">
-      <p class="demo__sello">Base provisional visible · datos ficticios · escena 3D pendiente de MiMo</p>
-      <h1 class="demo__titulo">Mapa de España 3D — ficha de comunidad</h1>
-      <p class="demo__intro">Vista provisional ya publicada en GitHub Pages: el ejemplo visual de la ficha de DeepSeek (PR #16), sin escena 3D todavía. Abre una página de papel, mira cómo emergen los símbolos y prueba los estados: sin selección, cargando, comunidad seleccionada y con símbolos. Todo se mueve con transformaciones; si tu sistema pide menos movimiento, la animación se apaga.</p>
-    </header>
-    <main class="demo__libro">
+  <body>
+    <main class="demo">
+      <header class="demo__cabecera">
+        <h1>Mapa de España 3D — ficha de comunidad</h1>
+        <p>Base provisional visible en GitHub Pages (sin escena 3D todavía, pendiente de MiMo): ejemplo visual con datos ficticios de Navarra y Andalucía. Elige una comunidad y un estado para ver cómo se abre la página de papel y emergen los símbolos. Al pulsar de nuevo «Seleccionada» o «Con símbolos» la animación se repite.</p>
+      </header>
       <section class="demo__controles" aria-label="Controles del ejemplo">
-        <div class="demo__grupo" role="group" aria-label="Comunidad">
-          <button type="button" data-comunidad="navarra">Navarra</button>
-          <button type="button" data-comunidad="andalucia">Andalucía</button>
-        </div>
-        <div class="demo__grupo" role="group" aria-label="Estado">
-          <button type="button" data-estado="sin-seleccion">Sin selección</button>
-          <button type="button" data-estado="cargando">Cargando</button>
-          <button type="button" data-estado="seleccionada">Seleccionada</button>
-          <button type="button" data-estado="con-simbolos">Con símbolos</button>
-        </div>
-        <button type="button" class="demo__repetir" data-repetir>Repetir animación</button>
+        <fieldset>
+          <legend>Comunidad</legend>
+          <button type="button" id="btn-navarra" aria-pressed="true">Navarra</button>
+          <button type="button" id="btn-andalucia" aria-pressed="false">Andalucía</button>
+        </fieldset>
+        <fieldset>
+          <legend>Estado</legend>
+          <button type="button" id="btn-sin-seleccion" aria-pressed="false">Sin selección</button>
+          <button type="button" id="btn-cargando" aria-pressed="false">Cargando</button>
+          <button type="button" id="btn-seleccionada" aria-pressed="true">Seleccionada</button>
+          <button type="button" id="btn-con-simbolos" aria-pressed="false">Con símbolos</button>
+        </fieldset>
       </section>
-      <section class="demo__escena" aria-label="Página de papel con la ficha">
-        <div id="ficha" class="demo__ficha"></div>
-        <p id="estado-actual" class="demo__estado" role="status"></p>
-      </section>
+      <div id="ficha" class="demo__ficha"></div>
     </main>
-    <script type="module" src="/src/ejemplo.ts"></script>
+    <script type="module" src="/src/ficha/ejemplo/ejemplo.ts"></script>
   </body>
 </html>
