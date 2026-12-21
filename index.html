@@ -3,34 +3,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ejemplo visual — ficha de comunidad</title>
+    <title>Mapa de España 3D — comunidades pulsables</title>
+    <meta
+      name="description"
+      content="Mapa de España 3D estilo libro desplegable de papel: pulsa una comunidad autónoma y consulta su ficha con símbolos y datos."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="demo">
-    <header class="demo__cabecera">
-      <p class="demo__sello">Ejemplo visual · datos ficticios</p>
-      <h1 class="demo__titulo">Ficha de comunidad</h1>
-      <p class="demo__intro">Base provisional visible en GitHub Pages, sin escena 3D todavía (pendiente de MiMo). Elige Navarra o Andalucía y observa cómo la ficha se abre como una página de papel y los símbolos emergen en cascada. Con la carga lenta activa, la ficha pasa primero por el estado de carga.</p>
+  <body>
+    <header class="cabecera">
+      <p class="etiqueta">Base visible · en construcción</p>
+      <h1>🗺️ Mapa de España 3D</h1>
+      <p>
+        Un libro desplegable de papel: cada comunidad es una pieza de cartulina
+        levantada sobre el mar. <strong>Pulsa una comunidad</strong> para ver su
+        ficha con símbolos y datos, arrastra para girar el mapa y usa la rueda
+        o los dedos para acercar.
+      </p>
     </header>
-    <main class="demo__libro">
-      <section class="demo__controles" aria-label="Controles del ejemplo">
-        <div class="demo__grupo" role="group" aria-label="Comunidad">
-          <button type="button" id="btn-navarra">Navarra</button>
-          <button type="button" id="btn-andalucia">Andalucía</button>
-          <button type="button" id="btn-cerrar">Cerrar ficha</button>
+
+    <main class="escenario">
+      <section aria-label="Mapa tridimensional de España">
+        <div id="mapa" class="mapa">
+          <p class="ayuda">Pulsa una comunidad · arrastra para girar</p>
         </div>
-        <label class="demo__carga">
-          <input type="checkbox" id="carga-lenta" />
-          Simular carga lenta
-        </label>
       </section>
-      <section class="demo__escena" aria-label="Página de papel con la ficha">
-        <div id="ficha" class="demo__ficha"></div>
-        <p id="estado-actual" class="demo__estado" role="status"></p>
+
+      <section class="panel" aria-label="Ficha de la comunidad seleccionada">
+        <p id="estado" class="estado" role="status">
+          Pulsa una comunidad del mapa o de la lista para ver su ficha.
+        </p>
+        <nav
+          id="lista-comunidades"
+          class="lista-comunidades"
+          aria-label="Comunidades autónomas, Ceuta y Melilla"
+        ></nav>
+        <div id="ficha"></div>
       </section>
     </main>
-    <script type="module" src="/src/ficha/ejemplo/ejemplo.ts"></script>
+
+    <footer class="pie">
+      <p>
+        Base provisional: contornos simplificados dibujados a mano alzada,
+        pendientes de sustituir por los contornos oficiales (tarea #4). Datos de
+        las fichas: <code>datos/comunidades.json</code>, con fuentes en
+        <code>FUENTES.md</code>. Canarias se muestra en un recuadro, como en los
+        mapas escolares.
+      </p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
