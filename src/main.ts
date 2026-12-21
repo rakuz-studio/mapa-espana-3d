@@ -157,10 +157,10 @@ function iniciarEscena(): void {
   escena.background = new THREE.Color(0xa8d8e8);
 
   const camara = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-  camara.position.set(0.2, -5.2, 14.5);
+  camara.position.set(0.2, -5.8, 16.2);
 
   const controles = new OrbitControls(camara, renderer.domElement);
-  controles.target.set(0.2, -0.8, 0);
+  controles.target.set(0.2, -1.05, 0);
   controles.enableDamping = true;
   controles.dampingFactor = 0.08;
   controles.minDistance = 7;
@@ -276,7 +276,7 @@ function iniciarEscena(): void {
         (baseZ + pieza.alturaObjetivo - pieza.grupo.position.z) *
         Math.min(1, delta * 10);
       const brillo =
-        pieza.id === seleccionada ? 0.22 : pieza.id === sobrevolada ? 0.1 : 0;
+        pieza.id === seleccionada ? 0.12 : pieza.id === sobrevolada ? 0.05 : 0;
       for (const material of pieza.materiales) {
         material.emissive.setScalar(brillo);
       }
