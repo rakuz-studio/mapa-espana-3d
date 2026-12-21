@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64">
+  <defs>
+    <clipPath id="bandera-andalucia-clip">
+      <rect width="96" height="64" rx="6"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bandera-andalucia-clip)">
+    <rect width="96" height="64" fill="#fff6e5"/>
+    <rect width="96" height="21.34" fill="#2a9d8f"/>
+    <rect y="42.66" width="96" height="21.34" fill="#2a9d8f"/>
+    <rect y="19" width="96" height="2.5" fill="#17695f" opacity="0.35"/>
+    <rect y="42.5" width="96" height="2.5" fill="#17695f" opacity="0.35"/>
+  </g>
+  <circle cx="48" cy="32" r="12" fill="#fff6e5" stroke="#17695f" stroke-width="3"/>
+  <path d="M42 38V27M54 38V27M39 26h6M51 26h6M39 39h6M51 39h6M45 24c2-3 4-3 6 0" fill="none" stroke="#17695f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M45 29c2 3 4 3 6 0" fill="none" stroke="#f2b134" stroke-width="3" stroke-linecap="round"/>
+</svg>

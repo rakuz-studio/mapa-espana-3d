@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ficha de comunidad — ejemplo visual (Navarra y Andalucía)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="demo">
+    <header class="demo__cabecera">
+      <p class="demo__sello">Ejemplo visual · datos ficticios</p>
+      <h1 class="demo__titulo">Ficha de comunidad</h1>
+      <p class="demo__intro">
+        Vista aislada del componente de ficha, sin escena 3D. Abre una página de papel, mira cómo emergen los
+        símbolos y prueba los estados: sin selección, cargando, comunidad seleccionada y cierre.
+      </p>
+    </header>
+
+    <main class="demo__libro">
+      <section class="demo__controles" aria-label="Controles de la demostración">
+        <h2>Probar estados</h2>
+        <div class="demo__botones">
+          <button type="button" class="demo__boton" id="btn-navarra">Seleccionar Navarra</button>
+          <button type="button" class="demo__boton" id="btn-andalucia">Seleccionar Andalucía</button>
+          <button type="button" class="demo__boton demo__boton--secundario" id="btn-cerrar">Cerrar ficha</button>
+        </div>
+        <label class="demo__check">
+          <input type="checkbox" id="carga-lenta" />
+          Simular carga lenta (900 ms)
+        </label>
+        <p class="demo__estado" aria-live="polite">
+          Estado: <strong id="estado-actual">sin-seleccion</strong>
+        </p>
+        <p class="demo__ayuda">
+          Con la ficha abierta: Esc cierra y las flechas ← / → cambian de comunidad cuando el foco está dentro de la
+          ficha. Los botones «Anterior» y «Siguiente» también recorren las comunidades disponibles.
+        </p>
+      </section>
+
+      <div id="ficha" class="demo__ficha"></div>
+    </main>
+
+    <script type="module" src="/src/ficha/ejemplo/ejemplo.ts"></script>
+  </body>
+</html>
