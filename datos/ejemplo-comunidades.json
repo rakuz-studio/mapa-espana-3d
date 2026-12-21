@@ -1,0 +1,120 @@
+{
+  "ejemplo": true,
+  "aviso": "DATOS DE EJEMPLO: este archivo solo sirve para probar el componente de ficha. Las cifras, cargos y nombres de presidentes son ficticios o aproximados y no deben usarse como información real. Los datos verificados viven en datos/comunidades.json.",
+  "comunidades": [
+    {
+      "id": "navarra",
+      "ejemplo": true,
+      "nombre": "Navarra",
+      "nombre_oficial": "Comunidad Foral de Navarra",
+      "nombre_corto": "Navarra",
+      "capital": "Pamplona",
+      "poblacion": {
+        "valor": 672000,
+        "anio": 2025,
+        "fuente": "Dato de ejemplo (no verificado)"
+      },
+      "superficie_km2": 10391,
+      "provincias": ["Navarra"],
+      "lenguas": ["Castellano", "Euskera"],
+      "nota_lenguas": "Ejemplo: el euskera es cooficial en la zona vascófona de Navarra.",
+      "gentilicio": "navarro, navarra",
+      "presidente": {
+        "nombre": "María Ejemplo Ochoa",
+        "cargo_oficial": "Presidenta del Gobierno de Navarra",
+        "partido": "Partido de Ejemplo",
+        "desde": "2023-08-10",
+        "revisado": "2026-12-01",
+        "nota": "Dato de ejemplo: nombre y partido ficticios."
+      },
+      "simbolos": [
+        {
+          "nombre": "Castillo de Olite",
+          "tipo": "monumento",
+          "descripcion": "Castillo-palacio medieval de Olite, uno de los conjuntos fortificados más singulares de Navarra.",
+          "svg": "simbolos/ejemplo/navarra-castillo-olite.svg"
+        },
+        {
+          "nombre": "Selva de Irati",
+          "tipo": "naturaleza",
+          "descripcion": "Uno de los hayedos y abetales más extensos del Pirineo navarro, emblema natural de la comunidad.",
+          "svg": "simbolos/ejemplo/navarra-selva-irati.svg"
+        },
+        {
+          "nombre": "Pimiento del piquillo",
+          "tipo": "gastronomia",
+          "descripcion": "Pimiento rojo asado típico de Lodosa y la Ribera navarra, seña de identidad de su despensa.",
+          "svg": "simbolos/ejemplo/navarra-piquillo.svg"
+        },
+        {
+          "nombre": "Pañuelo de San Fermín",
+          "tipo": "tradicion",
+          "descripcion": "El pañuelo rojo que se anuda al cuello durante las fiestas de Pamplona, símbolo de fiesta compartida.",
+          "svg": "simbolos/ejemplo/navarra-panuelo.svg"
+        }
+      ],
+      "color": "#F2B134",
+      "color_acento": "#C07F12",
+      "bandera_svg": "simbolos/ejemplo/navarra-bandera.svg",
+      "dato_curioso": "Dato de ejemplo: las fiestas de San Fermín se celebran del 6 al 14 de julio. Texto ilustrativo para probar la ficha.",
+      "fuentes": ["Datos de ejemplo creados para probar el componente; no usar como fuente real."]
+    },
+    {
+      "id": "andalucia",
+      "ejemplo": true,
+      "nombre": "Andalucía",
+      "nombre_oficial": "Comunidad Autónoma de Andalucía",
+      "nombre_corto": "Andalucía",
+      "capital": "Sevilla",
+      "poblacion": {
+        "valor": 8600000,
+        "anio": 2025,
+        "fuente": "Dato de ejemplo (no verificado)"
+      },
+      "superficie_km2": 87599,
+      "provincias": ["Almería", "Cádiz", "Córdoba", "Granada", "Huelva", "Jaén", "Málaga", "Sevilla"],
+      "lenguas": ["Castellano"],
+      "nota_lenguas": "Ejemplo: el castellano es la única lengua oficial.",
+      "gentilicio": "andaluz, andaluza",
+      "presidente": {
+        "nombre": "Juan Ejemplo Moreno",
+        "cargo_oficial": "Presidente de la Junta de Andalucía",
+        "partido": "Partido de Ejemplo",
+        "desde": "2019-01-18",
+        "revisado": "2026-12-01",
+        "nota": "Dato de ejemplo: nombre y partido ficticios."
+      },
+      "simbolos": [
+        {
+          "nombre": "Alhambra",
+          "tipo": "monumento",
+          "descripcion": "Conjunto palatino nazarí de Granada, cumbre del arte andalusí y emblema de Andalucía.",
+          "svg": "simbolos/ejemplo/andalucia-alhambra.svg"
+        },
+        {
+          "nombre": "Olivo",
+          "tipo": "naturaleza",
+          "descripcion": "El olivar define el paisaje y la economía de amplias zonas andaluzas, y de él nace el aceite de oliva.",
+          "svg": "simbolos/ejemplo/andalucia-olivo.svg"
+        },
+        {
+          "nombre": "Flamenco",
+          "tipo": "cultura",
+          "descripcion": "Arte nacido en Andalucía que une cante, toque y baile, reconocido por la UNESCO como patrimonio inmaterial.",
+          "svg": "simbolos/ejemplo/andalucia-flamenco.svg"
+        },
+        {
+          "nombre": "Gazpacho",
+          "tipo": "gastronomia",
+          "descripcion": "Sopa fría de tomate, pan, aceite, vinagre y hortalizas, plato de verano muy andaluz.",
+          "svg": "simbolos/ejemplo/andalucia-gazpacho.svg"
+        }
+      ],
+      "color": "#2A9D8F",
+      "color_acento": "#17695F",
+      "bandera_svg": "simbolos/ejemplo/andalucia-bandera.svg",
+      "dato_curioso": "Dato de ejemplo: Andalucía es la comunidad autónoma más poblada de España. Texto ilustrativo para probar la ficha.",
+      "fuentes": ["Datos de ejemplo creados para probar el componente; no usar como fuente real."]
+    }
+  ]
+}

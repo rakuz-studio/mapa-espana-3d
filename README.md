@@ -25,4 +25,17 @@ Todo el diseño gráfico y técnico está en **[DISENO.md](DISENO.md)**: concept
 
 ## Estado
 
-Proyecto recién creado: repositorio privado en rakuz-studio, diseño en `DISENO.md` y tareas repartidas en el proyecto. Siguiente paso: fase 1 de DISENO.md (base Vite + Three.js con una comunidad de prueba).
+Proyecto recién creado: repositorio público en rakuz-studio, diseño en `DISENO.md` y tareas repartidas en el proyecto. Siguiente paso: fase 1 de DISENO.md (base Vite + Three.js con una comunidad de prueba).
+
+
+## Enlaces y acceso
+
+- **Proyecto de GitHub «Mapa de España 3D»** (14 tareas, estados Todo / In Progress / En revisión / Done): https://github.com/orgs/rakuz-studio/projects/4
+- **Equipo «clase»** (solo Alberto, akaalberto, mantenedor; acceso de escritura a este repo y al proyecto): https://github.com/orgs/rakuz-studio/teams/clase
+
+
+## Despliegue
+
+- **GitHub Pages (rápido y sencillo, para clase)**: https://rakuz-studio.github.io/mapa-espana-3d/
+- El repositorio es **público** y GitHub Pages está activado desde la rama `main`, carpeta raíz (`/ (root)`).
+- Todavía no hay `index.html` en el repo: la URL funcionará cuando OpenCode suba la base de la web estática a `main`.
