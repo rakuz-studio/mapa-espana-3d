@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa de España 3D — ficha de comunidad (ejemplo visual)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+  </head>
+  <body class="demo">
+    <header class="demo__cabecera">
+      <p class="demo__sello">Base provisional visible · datos ficticios · escena 3D pendiente de MiMo</p>
+      <h1 class="demo__titulo">Mapa de España 3D — ficha de comunidad</h1>
+      <p class="demo__intro">Vista provisional ya publicada en GitHub Pages: el ejemplo visual de la ficha de DeepSeek (PR #16), sin escena 3D todavía. Abre una página de papel, mira cómo emergen los símbolos y prueba los estados: sin selección, cargando, comunidad seleccionada y con símbolos. Todo se mueve con transformaciones; si tu sistema pide menos movimiento, la animación se apaga.</p>
+    </header>
+    <main class="demo__libro">
+      <section class="demo__controles" aria-label="Controles del ejemplo">
+        <div class="demo__grupo" role="group" aria-label="Comunidad">
+          <button type="button" data-comunidad="navarra">Navarra</button>
+          <button type="button" data-comunidad="andalucia">Andalucía</button>
+        </div>
+        <div class="demo__grupo" role="group" aria-label="Estado">
+          <button type="button" data-estado="sin-seleccion">Sin selección</button>
+          <button type="button" data-estado="cargando">Cargando</button>
+          <button type="button" data-estado="seleccionada">Seleccionada</button>
+          <button type="button" data-estado="con-simbolos">Con símbolos</button>
+        </div>
+        <button type="button" class="demo__repetir" data-repetir>Repetir animación</button>
+      </section>
+      <section class="demo__escena" aria-label="Página de papel con la ficha">
+        <div id="ficha" class="demo__ficha"></div>
+        <p id="estado-actual" class="demo__estado" role="status"></p>
+      </section>
+    </main>
+    <script type="module" src="/src/ejemplo.ts"></script>
+  </body>
+</html>
