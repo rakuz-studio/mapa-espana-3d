@@ -11,7 +11,7 @@
 
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { crearFicha, fuenteDesdeJson } from './ficha/index.js';
+import { crearFichaComunidad, fuenteDesdeLista } from './ficha/index.js';
 import { CONTORNOS, proyectar } from './mapa/contornos.js';
 import datosComunidades from '../datos/comunidades.json';
 import './estilos.css';
@@ -32,15 +32,15 @@ let seleccionada: string | null = null;
 
 // La ficha se crea antes que la escena para que la lista funcione
 // aunque WebGL no esté disponible.
-const ficha = crearFicha({
+const ficha = crearFichaComunidad({
   contenedor: contenedorFicha,
-  fuente: fuenteDesdeJson(datosComunidades),
+  fuente: fuenteDesdeLista(datosComunidades),
   seleccionInicial: 'navarra',
   onAbrir: (comunidad) => marcarSeleccion(comunidad.id),
   onNavegar: (comunidad) => marcarSeleccion(comunidad.id),
   onCerrar: () => marcarSeleccion(null),
   onError: (_error, id) => {
-    estado.textContent = `No se pudo abrir la ficha de ${nombres.get(id) ?? id}.`;
+    estado!.textContent = `No se pudo abrir la ficha de ${nombres.get(id) ?? id}.`;
   },
 });
 
@@ -49,7 +49,7 @@ function marcarSeleccion(id: string | null): void {
   for (const [botonId, boton] of botones) {
     boton.setAttribute('aria-pressed', String(botonId === id));
   }
-  estado.textContent = id
+  estado!.textContent = id
     ? `Comunidad seleccionada: ${nombres.get(id) ?? id}.`
     : 'Pulsa una comunidad del mapa o de la lista para ver su ficha.';
 }
