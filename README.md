@@ -39,7 +39,7 @@ Base visible en marcha, **no terminada**:
 - ✅ Despliegue provisional visible en GitHub Pages y base del mapa con comunidades extruidas pulsables y ficha (#8, primera entrega de #9).
 - ✅ Datos de las 17 comunidades + Ceuta y Melilla en `datos/comunidades.json` con `FUENTES.md` (#15, integrado en `main`).
 - ✅ Ficha de comunidad con símbolos emergentes (#16), conectada al mapa.
-- ⚠️ Los contornos actuales son **simplificados y provisionales** (`src/mapa/contornos.ts`, dibujados a mano alzada). Pendiente: `datos/contornos.geojson` oficial simplificado (#4) y sustituirlos.
+- ✅ Contornos reales en `datos/contornos.geojson` (es-atlas, IGN CC BY 4.0), generados con `scripts/contornos.mjs` (#4).
 - ⏳ Pendiente: símbolos 3D emergentes por comunidad, animaciones de papel completas, revisión de símbolos/presidentes, accesibilidad/móvil y rendimiento. Las tareas siguen abiertas en el proyecto hasta cumplir su criterio de terminado.
 
 ## Enlaces y acceso
