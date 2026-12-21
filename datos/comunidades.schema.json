@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/rakuz-studio/mapa-espana-3d/blob/main/datos/comunidades.schema.json",
+  "title": "Datos de las Comunidades y Ciudades Autónomas de España",
+  "description": "Esquema de validación para datos/comunidades.json del proyecto Mapa de España 3D (17 comunidades autónomas y 2 ciudades autónomas).",
+  "type": "object",
+  "required": ["metadatos", "comunidades"],
+  "additionalProperties": false,
+  "properties": {
+    "metadatos": {
+      "type": "object",
+      "required": [
+        "proyecto",
+        "version",
+        "fecha_comprobacion",
+        "total_entidades",
+        "total_comunidades_autonomas",
+        "total_ciudades_autonomas",
+        "fuente_poblacion_general",
+        "fuente_superficie_general",
+        "archivo_fuentes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "proyecto": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "fecha_comprobacion": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "total_entidades": { "type": "integer", "const": 19 },
+        "total_comunidades_autonomas": { "type": "integer", "const": 17 },
+        "total_ciudades_autonomas": { "type": "integer", "const": 2 },
+        "fuente_poblacion_general": {
+          "type": "object",
+          "required": ["organismo", "operacion", "url", "fecha_comprobacion"],
+          "additionalProperties": false,
+          "properties": {
+            "organismo": { "type": "string", "minLength": 1 },
+            "operacion": { "type": "string", "minLength": 1 },
+            "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+            "fecha_comprobacion": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+          }
+        },
+        "fuente_superficie_general": {
+          "type": "object",
+          "required": ["organismo", "operacion", "licencia", "url", "fecha_comprobacion"],
+          "additionalProperties": false,
+          "properties": {
+            "organismo": { "type": "string", "minLength": 1 },
+            "operacion": { "type": "string", "minLength": 1 },
+            "licencia": { "type": "string", "minLength": 1 },
+            "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+            "fecha_comprobacion": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+          }
+        },
+        "archivo_fuentes": { "type": "string", "minLength": 1 }
+      }
+    },
+    "comunidades": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "codigo_ine",
+          "tipo",
+          "nombre",
+          "nombre_oficial",
+          "nombre_corto",
+          "capital",
+          "nota_capital",
+          "poblacion",
+          "superficie_km2",
+          "superficie_fuente",
+          "densidad_hab_km2",
+          "provincias",
+          "nota_provincias",
+          "lenguas_oficiales",
+          "lenguas_cooficiales",
+          "nota_lenguas",
+          "gentilicio",
+          "presidente",
+          "simbolos",
+          "plato_tipico",
+          "fiesta_principal",
+          "dato_curioso"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "codigo_ine": { "type": "string", "pattern": "^(0[1-9]|1[0-9])$" },
+          "tipo": { "type": "string", "enum": ["comunidad_autonoma", "ciudad_autonoma"] },
+          "nombre": { "type": "string", "minLength": 1 },
+          "nombre_oficial": { "type": "string", "minLength": 1 },
+          "nombre_corto": { "type": "string", "minLength": 1 },
+          "capital": { "type": "string", "minLength": 1 },
+          "nota_capital": { "type": "string", "minLength": 1 },
+          "poblacion": {
+            "type": "object",
+            "required": ["valor", "anio", "fecha_referencia", "fuente", "url_fuente", "fecha_comprobacion"],
+            "additionalProperties": false,
+            "properties": {
+              "valor": { "type": "integer", "minimum": 1 },
+              "anio": { "type": "integer", "minimum": 2020, "maximum": 2100 },
+              "fecha_referencia": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "fuente": { "type": "string", "minLength": 1 },
+              "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" },
+              "fecha_comprobacion": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            }
+          },
+          "superficie_km2": { "type": "number", "exclusiveMinimum": 0 },
+          "superficie_fuente": {
+            "type": "object",
+            "required": ["organismo", "revision", "url_fuente", "fecha_comprobacion"],
+            "additionalProperties": false,
+            "properties": {
+              "organismo": { "type": "string", "minLength": 1 },
+              "revision": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" },
+              "fecha_comprobacion": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            }
+          },
+          "densidad_hab_km2": { "type": "number", "exclusiveMinimum": 0 },
+          "provincias": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true
+          },
+          "nota_provincias": { "type": "string", "minLength": 1 },
+          "lenguas_oficiales": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true
+          },
+          "lenguas_cooficiales": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true
+          },
+          "nota_lenguas": { "type": "string", "minLength": 1 },
+          "gentilicio": { "type": "string", "minLength": 1 },
+          "presidente": {
+            "type": "object",
+            "required": [
+              "nombre",
+              "cargo_oficial",
+              "partido",
+              "desde",
+              "mandato_actual_desde",
+              "nombramiento_boe",
+              "url_fuente",
+              "portal_oficial",
+              "fecha_comprobacion"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "nombre": { "type": "string", "minLength": 1 },
+              "cargo_oficial": { "type": "string", "minLength": 1 },
+              "partido": { "type": "string", "minLength": 1 },
+              "desde": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "mandato_actual_desde": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "nombramiento_boe": { "type": "string", "minLength": 1 },
+              "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" },
+              "portal_oficial": { "type": "string", "format": "uri", "pattern": "^https?://" },
+              "fecha_comprobacion": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "nota": { "type": "string" }
+            }
+          },
+          "simbolos": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["nombre", "categoria", "descripcion", "nota_visual_papel", "fuente", "url_fuente"],
+              "additionalProperties": false,
+              "properties": {
+                "nombre": { "type": "string", "minLength": 1 },
+                "categoria": {
+                  "type": "string",
+                  "enum": ["monumento", "naturaleza", "cultura", "gastronomia", "tradicion"]
+                },
+                "descripcion": { "type": "string", "minLength": 10 },
+                "nota_visual_papel": { "type": "string", "minLength": 10 },
+                "fuente": { "type": "string", "minLength": 1 },
+                "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" }
+              }
+            }
+          },
+          "plato_tipico": {
+            "type": "object",
+            "required": ["nombre", "descripcion", "reconocimiento", "fuente", "url_fuente"],
+            "additionalProperties": false,
+            "properties": {
+              "nombre": { "type": "string", "minLength": 1 },
+              "descripcion": { "type": "string", "minLength": 10 },
+              "reconocimiento": { "type": "string", "minLength": 1 },
+              "fuente": { "type": "string", "minLength": 1 },
+              "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" }
+            }
+          },
+          "fiesta_principal": {
+            "type": "object",
+            "required": ["nombre", "ambito", "reconocimiento", "descripcion", "fuente", "url_fuente"],
+            "additionalProperties": false,
+            "properties": {
+              "nombre": { "type": "string", "minLength": 1 },
+              "ambito": { "type": "string", "minLength": 1 },
+              "reconocimiento": { "type": "string", "minLength": 1 },
+              "descripcion": { "type": "string", "minLength": 10 },
+              "fuente": { "type": "string", "minLength": 1 },
+              "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" }
+            }
+          },
+          "dato_curioso": {
+            "type": "object",
+            "required": ["texto", "fuente", "url_fuente"],
+            "additionalProperties": false,
+            "properties": {
+              "texto": { "type": "string", "minLength": 20 },
+              "fuente": { "type": "string", "minLength": 1 },
+              "url_fuente": { "type": "string", "format": "uri", "pattern": "^https?://" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
