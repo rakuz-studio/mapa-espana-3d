@@ -1,0 +1,85 @@
+{
+  "proyecto": "Mapa de España 3D",
+  "fecha_comprobacion": "2026-12-21",
+  "organizacion_territorial": {
+    "total_entidades": 19,
+    "comunidades_autonomas": 17,
+    "ciudades_autonomas": 2,
+    "provincias": 50,
+    "fuente": "Constitución Española de 1978, Estatutos de Autonomía y BDDAE / NGMEP (IGN)",
+    "url_fuente": "https://www.ign.es/web/ign/portal/comunidades-autonomas"
+  },
+  "poblacion_total": {
+    "valor": 49618622,
+    "anio": 2026,
+    "fecha_referencia": "2026-01-01",
+    "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+    "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+    "fecha_comprobacion": "2026-12-21"
+  },
+  "superficie_total_km2": {
+    "valor": 506020.7,
+    "nota": "Suma exacta de las 17 comunidades autónomas y las 2 ciudades autónomas en IGN_INFOGEO_CCAA.xlsx (revisión 2025-10-23; excluye plazas menores no adscritas a CCAA o variaciones de redondeo respecto a la cifra histórica redondeada de 505.990 km² del Anuario INE).",
+    "fuente": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+    "licencia": "CC BY 4.0 ign.es, 2025",
+    "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+    "fecha_comprobacion": "2026-12-21"
+  },
+  "densidad_media_hab_km2": 98.06,
+  "lenguas_cooficiales_por_comunidad": [
+    {
+      "id": "illes-balears",
+      "nombre": "Illes Balears",
+      "lenguas_cooficiales": [
+        "catalán"
+      ],
+      "nota": "El catalán, lengua propia de las Illes Balears, es lengua cooficial junto con el castellano en todo el territorio (art. 4, LO 1/2007)."
+    },
+    {
+      "id": "cataluna",
+      "nombre": "Cataluña",
+      "lenguas_cooficiales": [
+        "catalán",
+        "occitano (aranés)"
+      ],
+      "nota": "El catalán (lengua propia de Cataluña) y el castellano son oficiales en todo el territorio; el occitano, denominado aranés en Arán, es lengua propia de ese territorio y oficial en Cataluña (art. 6, LO 6/2006)."
+    },
+    {
+      "id": "comunitat-valenciana",
+      "nombre": "Comunitat Valenciana",
+      "lenguas_cooficiales": [
+        "valenciano"
+      ],
+      "nota": "El valenciano, lengua propia de la Comunitat Valenciana, y el castellano son ambos idiomas oficiales (art. 6, LO 5/1982)."
+    },
+    {
+      "id": "galicia",
+      "nombre": "Galicia",
+      "lenguas_cooficiales": [
+        "gallego"
+      ],
+      "nota": "El gallego, lengua propia de Galicia, y el castellano son ambos idiomas oficiales en todo el territorio (art. 5, LO 1/1981)."
+    },
+    {
+      "id": "navarra",
+      "nombre": "Comunidad Foral de Navarra",
+      "lenguas_cooficiales": [
+        "euskera"
+      ],
+      "nota": "El castellano es oficial en toda Navarra; el euskera tiene carácter de lengua oficial exclusivamente en las zonas vascoparlantes (zona vascófona) conforme al art. 9 de la LORAFNA (LO 13/1982)."
+    },
+    {
+      "id": "pais-vasco",
+      "nombre": "País Vasco",
+      "lenguas_cooficiales": [
+        "euskera"
+      ],
+      "nota": "El euskera, lengua propia del Pueblo Vasco, tiene junto con el castellano carácter de lengua oficial en todo Euskadi (art. 6, LO 3/1979)."
+    }
+  ],
+  "archivos_datos": {
+    "comunidades": "datos/comunidades.json",
+    "esquema": "datos/comunidades.schema.json",
+    "fuentes": "FUENTES.md"
+  }
+}

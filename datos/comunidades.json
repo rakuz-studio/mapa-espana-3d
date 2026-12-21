@@ -1,0 +1,1846 @@
+{
+  "metadatos": {
+    "proyecto": "Mapa de España 3D",
+    "version": "1.0.0",
+    "fecha_comprobacion": "2026-12-21",
+    "total_entidades": 19,
+    "total_comunidades_autonomas": 17,
+    "total_ciudades_autonomas": 2,
+    "fuente_poblacion_general": {
+      "organismo": "Instituto Nacional de Estadística (INE)",
+      "operacion": "Censo Anual de Población (a 1 de enero de 2026, tabla 67988, actualización 2026-11-24)",
+      "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+      "fecha_comprobacion": "2026-12-21"
+    },
+    "fuente_superficie_general": {
+      "organismo": "Instituto Geográfico Nacional (IGN)",
+      "operacion": "Información Geográfica Destacada: Comunidades autónomas o ciudades con estatuto de autonomía (BDDAE / NGMEP, revisión 2025-10-23)",
+      "licencia": "CC BY 4.0 ign.es, 2025",
+      "url": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+      "fecha_comprobacion": "2026-12-21"
+    },
+    "archivo_fuentes": "FUENTES.md"
+  },
+  "comunidades": [
+    {
+      "id": "andalucia",
+      "codigo_ine": "01",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Andalucía",
+      "nombre_oficial": "Andalucía",
+      "nombre_corto": "Andalucía",
+      "capital": "Sevilla",
+      "nota_capital": "Capital de Andalucía y sede del Parlamento, la Presidencia de la Junta y el Consejo de Gobierno (art. 4, LO 2/2007). La sede del Tribunal Superior de Justicia de Andalucía radica en Granada.",
+      "poblacion": {
+        "valor": 8757649,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 87598.86,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 99.97,
+      "provincias": [
+        "Almería",
+        "Cádiz",
+        "Córdoba",
+        "Granada",
+        "Huelva",
+        "Jaén",
+        "Málaga",
+        "Sevilla"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 8 provincias.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). El art. 10.3.4.º del Estatuto (LO 2/2007) promueve la defensa, estudio y prestigio de la modalidad lingüística andaluza.",
+      "gentilicio": "andaluz, andaluza",
+      "presidente": {
+        "nombre": "Juan Manuel Moreno Bonilla",
+        "cargo_oficial": "Presidente de la Junta de Andalucía",
+        "partido": "PP",
+        "desde": "2019-01-18",
+        "mandato_actual_desde": "2026-07-05",
+        "nombramiento_boe": "Real Decreto 558/2026, de 3 de julio (BOE-A-2026-14503)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14503",
+        "portal_oficial": "https://www.juntadeandalucia.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "La Alhambra de Granada",
+          "categoria": "monumento",
+          "descripcion": "Ciudad palatina y fortaleza nazarí de los siglos XIII al XV, icono arquitectónico de Andalucía y Patrimonio Mundial UNESCO desde 1984 (ampliada al Albaicín en 1994).",
+          "nota_visual_papel": "Perfil escalonado de muralla y torres almenadas con arcos de herradura y cipreses verticales en primer plano.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/314/"
+        },
+        {
+          "nombre": "Lince ibérico en Doñana",
+          "categoria": "naturaleza",
+          "descripcion": "El Parque Nacional de Doñana (Patrimonio Mundial UNESCO desde 1994) alberga marismas, dunas y cotos que refugian especies emblemáticas como el lince ibérico.",
+          "nota_visual_papel": "Silueta erguida de felino con pinceles en las orejas y patillas marcadas junto a juncos y pinos piñoneros.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/685/"
+        },
+        {
+          "nombre": "Flamenco",
+          "categoria": "cultura",
+          "descripcion": "Expresión artística de cante, baile y toque arraigada en Andalucía, inscrita por la UNESCO como Patrimonio Cultural Inmaterial de la Humanidad en 2010.",
+          "nota_visual_papel": "Guitarra española inclinada junto a un abanico abierto y volantes curvos en movimiento.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/en/RL/flamenco-00363"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Gazpacho andaluz",
+        "descripcion": "Sopa fría tradicional de tomate maduro, pimiento verde, ajo, pan, vinagre, aceite de oliva virgen extra, agua y sal.",
+        "reconocimiento": "Receta tradicional emblemática documentada por Turismo de Andalucía.",
+        "fuente": "Turismo de Andalucía (Junta de Andalucía)",
+        "url_fuente": "https://www.andalucia.org/listing/gazpacho-andaluz/20480102/"
+      },
+      "fiesta_principal": {
+        "nombre": "Feria de Abril de Sevilla",
+        "ambito": "Sevilla",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (BOE núm. 41, 16 de febrero de 1980)",
+        "descripcion": "Nacida en 1847 como feria ganadera y transformada en gran fiesta primaveral de casetas, portada monumental, farolillos, caballos y música tradicional.",
+        "fuente": "BOE (BOE-A-1980-3772)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-3772"
+      },
+      "dato_curioso": {
+        "texto": "El pico Mulhacén, en el Parque Nacional de Sierra Nevada (Granada), es la cumbre más alta de la península ibérica y la segunda de España, con una altitud oficial de 3.479 metros.",
+        "fuente": "MITECO — Red de Parques Nacionales (Sierra Nevada)",
+        "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/valores-naturales/valores-naturales-medio-natural.html"
+      }
+    },
+    {
+      "id": "aragon",
+      "codigo_ine": "02",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Aragón",
+      "nombre_oficial": "Aragón",
+      "nombre_corto": "Aragón",
+      "capital": "Zaragoza",
+      "nota_capital": "Capital oficial de Aragón según el art. 3.3 del Estatuto de Autonomía (LO 5/2007).",
+      "poblacion": {
+        "valor": 1383146,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 47739.65,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 28.97,
+      "provincias": [
+        "Huesca",
+        "Teruel",
+        "Zaragoza"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 3 provincias.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano. El art. 7 del Estatuto (LO 5/2007) reconoce y protege las lenguas y modalidades lingüísticas propias de Aragón (aragonés y catalán de Aragón) como patrimonio histórico y cultural, sin carácter cooficial.",
+      "gentilicio": "aragonés, aragonesa",
+      "presidente": {
+        "nombre": "Jorge Antonio Azcón Navarro",
+        "cargo_oficial": "Presidente de Aragón",
+        "partido": "PP",
+        "desde": "2023-08-11",
+        "mandato_actual_desde": "2026-04-30",
+        "nombramiento_boe": "Real Decreto 367/2026, de 29 de abril (BOE-A-2026-9361)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9361",
+        "portal_oficial": "https://www.aragon.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Basílica de Nuestra Señora del Pilar",
+          "categoria": "monumento",
+          "descripcion": "Gran templo barroco a orillas del río Ebro en Zaragoza, referente arquitectónico e histórico de Aragón con frescos de Francisco de Goya.",
+          "nota_visual_papel": "Silueta alargada con cuatro torres esbeltas en las esquinas y múltiples cúpulas con linternas sobre los arcos de un puente.",
+          "fuente": "Turismo de Aragón",
+          "url_fuente": "https://www.turismodearagon.com/ficha/basilica-de-nuestra-senora-del-pilar-zaragoza/"
+        },
+        {
+          "nombre": "Parque Nacional de Ordesa y Monte Perdido",
+          "categoria": "naturaleza",
+          "descripcion": "Espacio pirenaico declarado parque nacional en 1918 y Patrimonio Mundial en 1997, célebre por sus cañones glaciares y el macizo calcáreo de Monte Perdido.",
+          "nota_visual_papel": "Cañón en forma de U con paredes verticales escalonadas, cascada fina central y cumbres pirenaicas detrás.",
+          "fuente": "MITECO — Red de Parques Nacionales",
+          "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html"
+        },
+        {
+          "nombre": "La Jota aragonesa",
+          "categoria": "tradicion",
+          "descripcion": "Género tradicional de música, canto y baile profundamente vinculado a Aragón, declarado Manifestación Representativa del Patrimonio Cultural Inmaterial en 2023.",
+          "nota_visual_papel": "Pareja de bailadores con brazos en arco sosteniendo castañuelas, pañuelo anudado en la cabeza y falda acampanada.",
+          "fuente": "BOE — Real Decreto 600/2023 (BOE-A-2023-16638)",
+          "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-16638"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Ternasco de Aragón asado",
+        "descripcion": "Cordero joven tierno de razas ovinas autóctonas aragonesas asado tradicionalmente al horno.",
+        "reconocimiento": "Indicación Geográfica Protegida (IGP) «Ternasco de Aragón» (primera carne fresca española con denominación específica en 1989; IGP europea desde 1996).",
+        "fuente": "MAPA — Calidad Diferenciada",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/carnes/igp_ternasco_aragon"
+      },
+      "fiesta_principal": {
+        "nombre": "Fiestas del Pilar",
+        "ambito": "Zaragoza",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (Resolución de 23 de septiembre de 2019, BOE-A-2019-14399)",
+        "descripcion": "Fiestas patronales celebradas en torno al 12 de octubre con la multitudinaria Ofrenda de Flores a la Virgen del Pilar y el histórico Rosario de Cristal.",
+        "fuente": "BOE (BOE-A-2019-14399)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-14399"
+      },
+      "dato_curioso": {
+        "texto": "Declarado el 16 de agosto de 1918 como uno de los dos primeros parques nacionales de España, el Parque Nacional de Ordesa y Monte Perdido gira en torno a Monte Perdido (3.355 m), el mayor macizo calcáreo de Europa.",
+        "fuente": "MITECO — Red de Parques Nacionales (Ordesa y Monte Perdido)",
+        "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html"
+      }
+    },
+    {
+      "id": "asturias",
+      "codigo_ine": "03",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Principado de Asturias",
+      "nombre_oficial": "Principado de Asturias",
+      "nombre_corto": "Asturias",
+      "capital": "Oviedo",
+      "nota_capital": "Sede oficial de las instituciones del Principado de Asturias según el art. 5 del Estatuto de Autonomía (LO 7/1981), que no utiliza expresamente el término «capital».",
+      "poblacion": {
+        "valor": 1022524,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 10605.7,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 96.41,
+      "provincias": [
+        "Asturias"
+      ],
+      "nota_provincias": "Comunidad autónoma uniprovincial.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano. El art. 4 del Estatuto (LO 7/1981) establece la protección y promoción del bable (asturiano) —desarrollada por ley autonómica junto al gallego-asturiano—, sin estatus de cooficialidad.",
+      "gentilicio": "asturiano, asturiana",
+      "presidente": {
+        "nombre": "Adrián Barbón Rodríguez",
+        "cargo_oficial": "Presidente del Principado de Asturias",
+        "partido": "PSOE",
+        "desde": "2019-07-20",
+        "mandato_actual_desde": "2023-07-27",
+        "nombramiento_boe": "Real Decreto 693/2023, de 19 de julio (BOE-A-2023-16738)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-16738",
+        "portal_oficial": "https://www.asturias.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Santa María del Naranco",
+          "categoria": "monumento",
+          "descripcion": "Obra cumbre del arte prerrománico asturiano del siglo IX en el monte Naranco (Oviedo), inscrita como Patrimonio Mundial de la UNESCO en 1985.",
+          "nota_visual_papel": "Edificio rectangular de dos pisos con cubierta a dos aguas, contrafuertes verticales y mirador frontal de tres arcos peraltados.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/312/"
+        },
+        {
+          "nombre": "Oso pardo cantábrico",
+          "categoria": "naturaleza",
+          "descripcion": "Especie emblemática de la cordillera Cantábrica cuyos principales núcleos de población y conservación en libertad habitan los montes de Asturias.",
+          "nota_visual_papel": "Silueta robusta de oso pardo de perfil con lomo redondeado acompañado de helechos y hojas de roble.",
+          "fuente": "MITECO — Estrategia de conservación del oso pardo cantábrico",
+          "url_fuente": "https://www.miteco.gob.es/es/biodiversidad/publicaciones/pbl-fauna-flora-estrategias-oso-cantabrico.html"
+        },
+        {
+          "nombre": "Cultura sidrera asturiana",
+          "categoria": "gastronomia",
+          "descripcion": "Tradición productiva y social en torno a la sidra natural de manzana y su escanciado, inscrita como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2024.",
+          "nota_visual_papel": "Botella alzada en diagonal vertiendo un chorro fino vertical hacia el borde inclinado de un vaso ancho.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/es/RL/cultura-de-la-sidra-asturiana-01959"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Fabada asturiana",
+        "descripcion": "Guiso tradicional a fuego lento de judías blancas variedad Granja Asturiana con compangu (chorizo, morcilla asturiana, lacón y tocino).",
+        "reconocimiento": "Elaborada con Faba Asturiana, Indicación Geográfica Protegida (IGP) europea desde 1996.",
+        "fuente": "MAPA — IGP Faba Asturiana",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/legumbres/igp_fabastur"
+      },
+      "fiesta_principal": {
+        "nombre": "Descenso Internacional del Sella (Fiesta de las Piraguas)",
+        "ambito": "Arriondas y Ribadesella",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (BOE núm. 41, 16 de febrero de 1980)",
+        "descripcion": "Celebrada el primer sábado de agosto, une una célebre competición internacional de piragüismo fluvial con una romería popular entre Arriondas y Ribadesella.",
+        "fuente": "BOE (BOE-A-1980-3772)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-3772"
+      },
+      "dato_curioso": {
+        "texto": "El 22 de julio de 1918 se declaró en Asturias el Parque Nacional de la Montaña de Covadonga, primer parque nacional de España y origen del actual Parque Nacional de los Picos de Europa.",
+        "fuente": "MITECO — Red de Parques Nacionales (Picos de Europa)",
+        "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/picos-europa/historia.html"
+      }
+    },
+    {
+      "id": "illes-balears",
+      "codigo_ine": "04",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Illes Balears",
+      "nombre_oficial": "Illes Balears",
+      "nombre_corto": "Baleares",
+      "capital": "Palma",
+      "nota_capital": "Capital de las Illes Balears y sede permanente del Parlamento, de la Presidencia y del Govern (art. 7, LO 1/2007).",
+      "poblacion": {
+        "valor": 1263555,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 4991.7,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 253.13,
+      "provincias": [
+        "Illes Balears"
+      ],
+      "nota_provincias": "Comunidad autónoma uniprovincial insular.",
+      "lenguas_oficiales": [
+        "castellano",
+        "catalán"
+      ],
+      "lenguas_cooficiales": [
+        "catalán"
+      ],
+      "nota_lenguas": "El catalán, lengua propia de las Illes Balears, es lengua cooficial junto con el castellano en todo el territorio (art. 4, LO 1/2007).",
+      "gentilicio": "balear",
+      "presidente": {
+        "nombre": "Margarita Prohens Rigo",
+        "cargo_oficial": "Presidenta de las Illes Balears",
+        "partido": "PP",
+        "desde": "2023-07-07",
+        "mandato_actual_desde": "2023-07-07",
+        "nombramiento_boe": "Real Decreto 603/2023, de 6 de julio (BOE-A-2023-15738)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-15738",
+        "portal_oficial": "https://www.caib.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Catedral de Santa María de Palma (La Seu)",
+          "categoria": "monumento",
+          "descripcion": "Catedral gótica levantina erguida desde el siglo XIII sobre las murallas de Palma frente al mar, célebre por su gran rosetón calado.",
+          "nota_visual_papel": "Fachada gótica vertical con arbotantes escalonados, pináculos agudos, gran rosetón circular y muralla costera en la base.",
+          "fuente": "Turismo de las Illes Balears (AETIB)",
+          "url_fuente": "https://www.illesbalears.travel/index.php/es/mallorca/catedral-la-seu-catedral-de-mallorca"
+        },
+        {
+          "nombre": "Praderas de Posidonia oceanica",
+          "categoria": "naturaleza",
+          "descripcion": "Planta marina endémica del Mediterráneo cuyas praderas entre Ibiza y Formentera fueron declaradas Patrimonio Mundial de la UNESCO en 1999.",
+          "nota_visual_papel": "Manojo ondulado de cintas vegetales marinas brotando del fondo con pequeños peces mediterráneos entre las hojas.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/417/"
+        },
+        {
+          "nombre": "Taula de la Menorca Talayótica",
+          "categoria": "cultura",
+          "descripcion": "Monumento megalítico prehistórico en forma de «T» propio de la cultura talayótica de Menorca, declarada Patrimonio Mundial de la UNESCO en 2023.",
+          "nota_visual_papel": "Dos grandes losas megalíticas encajadas en forma de «T» dentro de un recinto semicircular de piedras.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/1528/"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Ensaimada de Mallorca",
+        "descripcion": "Pieza tradicional de repostería de masa fermentada enrollada en espiral con manteca de cerdo (saïm), harina, huevos y azúcar.",
+        "reconocimiento": "Indicación Geográfica Protegida (IGP) «Ensaimada de Mallorca / Ensaimada mallorquina».",
+        "fuente": "MAPA — Calidad Diferenciada",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/pana_paste/igp_ensaimada_mallorca"
+      },
+      "fiesta_principal": {
+        "nombre": "El Canto de la Sibila (El Cant de la Sibil·la)",
+        "ambito": "Iglesias de Mallorca",
+        "reconocimiento": "Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO (2010)",
+        "descripcion": "Canto litúrgico medieval interpretado cada noche del 24 de diciembre por una voz solista infantil que camina en procesión portando una espada alzada.",
+        "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+        "url_fuente": "https://ich.unesco.org/en/RL/chant-of-the-sybil-on-majorca-00360"
+      },
+      "dato_curioso": {
+        "texto": "Estudios del CSIC determinaron que las praderas clonales de Posidonia oceanica entre Ibiza y Formentera (Patrimonio Mundial UNESCO) pueden superar los 100.000 años de edad, figurando entre los organismos vivos más longevos de la biosfera.",
+        "fuente": "CSIC",
+        "url_fuente": "https://www.csic.es/es/actualidad-del-csic/descubren-que-la-posidonia-oceanica-es-la-especie-mas-longeva-de-la-biosfera"
+      }
+    },
+    {
+      "id": "canarias",
+      "codigo_ine": "05",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Canarias",
+      "nombre_oficial": "Canarias",
+      "nombre_corto": "Canarias",
+      "capital": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria",
+      "nota_capital": "Capitalidad compartida entre Santa Cruz de Tenerife y Las Palmas de Gran Canaria (art. 5.1, LO 1/2018); la sede de la Presidencia alterna entre ambas por periodos legislativos.",
+      "poblacion": {
+        "valor": 2279631,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 7445.58,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 306.17,
+      "provincias": [
+        "Las Palmas",
+        "Santa Cruz de Tenerife"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial archipielágica (2 provincias).",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "canario, canaria",
+      "presidente": {
+        "nombre": "Fernando Clavijo Batlle",
+        "cargo_oficial": "Presidente de Canarias",
+        "partido": "Coalición Canaria (CC)",
+        "desde": "2023-07-14",
+        "mandato_actual_desde": "2023-07-14",
+        "nombramiento_boe": "Real Decreto 644/2023, de 13 de julio (BOE-A-2023-16293)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-16293",
+        "portal_oficial": "https://www.gobiernodecanarias.org",
+        "fecha_comprobacion": "2026-12-21",
+        "nota": "Etapa actual ininterrumpida desde 2023-07-14; previamente presidió Canarias entre 2015 y 2019."
+      },
+      "simbolos": [
+        {
+          "nombre": "Volcán del Teide",
+          "categoria": "naturaleza",
+          "descripcion": "Estratovolcán de Tenerife y pico más alto de España (3.715 m), cuyo Parque Nacional fue inscrito en 2007 como Patrimonio Mundial de la UNESCO.",
+          "nota_visual_papel": "Cono volcánico piramidal con cráter truncado y silueta de roques escarpados en la base.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/1258/"
+        },
+        {
+          "nombre": "San Cristóbal de La Laguna",
+          "categoria": "monumento",
+          "descripcion": "Primera ciudad colonial no fortificada de trazado reticular regular que sirvió de modelo urbanístico en América, Patrimonio Mundial UNESCO desde 1999.",
+          "nota_visual_papel": "Fachada tradicional canaria de dos plantas con balcón de celosía de madera, alero de teja y campanario.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/929/"
+        },
+        {
+          "nombre": "Silbo Gomero",
+          "categoria": "tradicion",
+          "descripcion": "Lenguaje silbado tradicional de La Gomera capaz de transmitir mensajes a través de barrancos, Patrimonio Cultural Inmaterial de la Humanidad UNESCO desde 2009.",
+          "nota_visual_papel": "Silueta de perfil sobre un risco con la mano junto a los labios y ondas concéntricas cruzando un barranco.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-the-silbo-gomero-00172"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Papas arrugadas con mojo",
+        "descripcion": "Papas pequeñas locales cocidas con piel y abundante sal hasta arrugarse, acompañadas de salsa mojo (picón o verde).",
+        "reconocimiento": "Elaboradas con Papas Antiguas de Canarias, Denominación de Origen Protegida (DOP) que ampara 29 variedades locales tradicionales.",
+        "fuente": "MAPA — Calidad Diferenciada",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/hortalizas/dop_papas_antiguas_canarias"
+      },
+      "fiesta_principal": {
+        "nombre": "Carnaval de Santa Cruz de Tenerife",
+        "ambito": "Santa Cruz de Tenerife",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (Resolución de 18 de enero de 1980, BOE-A-1980-12711)",
+        "descripcion": "Celebración invernal emblemática de Canarias, famosa por la Gala de Elección de la Reina, murgas, comparsas, cabalgata y el Entierro de la Sardina.",
+        "fuente": "BOE (BOE-A-1980-12711)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-12711"
+      },
+      "dato_curioso": {
+        "texto": "Aunque el Teide se alza 3.715 metros sobre el nivel del mar, medido desde su base en el lecho oceánico alcanza unos 7.500 metros, siendo la tercera mayor estructura volcánica de la Tierra.",
+        "fuente": "UNESCO World Heritage Centre / MITECO",
+        "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/teide.html"
+      }
+    },
+    {
+      "id": "cantabria",
+      "codigo_ine": "06",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Cantabria",
+      "nombre_oficial": "Cantabria",
+      "nombre_corto": "Cantabria",
+      "capital": "Santander",
+      "nota_capital": "Capital de la Comunidad Autónoma y sede de sus instituciones de autogobierno (art. 2.2, LO 8/1981).",
+      "poblacion": {
+        "valor": 597389,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 5330.2,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 112.08,
+      "provincias": [
+        "Cantabria"
+      ],
+      "nota_provincias": "Comunidad autónoma uniprovincial.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "cántabro, cántabra",
+      "presidente": {
+        "nombre": "María José Sáenz de Buruaga Gómez",
+        "cargo_oficial": "Presidenta de la Comunidad Autónoma de Cantabria",
+        "partido": "PP",
+        "desde": "2023-07-05",
+        "mandato_actual_desde": "2023-07-05",
+        "nombramiento_boe": "Real Decreto 568/2023, de 3 de julio (BOE-A-2023-15471)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-15471",
+        "portal_oficial": "https://www.cantabria.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Palacio de la Magdalena",
+          "categoria": "monumento",
+          "descripcion": "Edificio ecléctico erigido entre 1909 y 1912 en la península de la Magdalena (Santander), antigua residencia estival real y sede histórica de la UIMP.",
+          "nota_visual_papel": "Palacio alargado con tejados inclinados, chimeneas altas, torrecillas laterales y arquería central sobre un promontorio costero.",
+          "fuente": "Turismo de Cantabria",
+          "url_fuente": "https://turismodecantabria.com/blog/la-magdalena-un-bosque-de-cuento/"
+        },
+        {
+          "nombre": "Teleférico de Fuente Dé (Picos de Europa)",
+          "categoria": "naturaleza",
+          "descripcion": "Enclave de alta montaña en Liébana dentro del Parque Nacional de los Picos de Europa, cuyo teleférico salva 753 metros de desnivel hasta el Mirador del Cable.",
+          "nota_visual_papel": "Cabina suspendida en un cable inclinado ascendiendo hacia un murallón calizo escarpado de cumbres dentadas.",
+          "fuente": "Turismo de Cantabria",
+          "url_fuente": "https://turismodecantabria.com/descubrela/folletos-turisticos/teleferico-fuente-de-y-aliva/"
+        },
+        {
+          "nombre": "Bisonte de la Cueva de Altamira",
+          "categoria": "cultura",
+          "descripcion": "Figura rupestre paleolítica emblemática de la Cueva de Altamira (Santillana del Mar), obra cumbre del arte cuaternario europeo y Patrimonio Mundial UNESCO desde 1985.",
+          "nota_visual_papel": "Silueta de bisonte paleolítico encogido de joroba prominente, cuernos cortos curvos y trazos rupestres de contorno grueso.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/310/"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Cocido montañés",
+        "descripcion": "Guiso tradicional cántabro cocinado en una sola olla con alubias blancas, berza y compango de cerdo (chorizo, morcilla, costilla y tocino).",
+        "reconocimiento": "Plato emblemático de la cocina tradicional cántabra documentado por Turismo de Cantabria.",
+        "fuente": "Turismo de Cantabria",
+        "url_fuente": "https://turismodecantabria.com/blog/cantabria-a-fuego-lento-platos-y-productos-para-saborear-el-territorio/"
+      },
+      "fiesta_principal": {
+        "nombre": "Guerras Cántabras",
+        "ambito": "Los Corrales de Buelna",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (Resolución de 31 de mayo de 2019, BOE-A-2019-9390)",
+        "descripcion": "Recreación histórica que escenifica los enfrentamientos entre las tribus cántabras y las legiones romanas durante las campañas de Augusto (29–19 a. C.).",
+        "fuente": "BOE (BOE-A-2019-9390)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-9390"
+      },
+      "dato_curioso": {
+        "texto": "Las pinturas de la Cueva de Altamira —descubiertas en 1879 por María Sanz de Sautuola, de ocho años, junto a su padre Marcelino— fueron el primer conjunto de arte paleolítico identificado en el mundo, aunque su autenticidad científica no se reconoció hasta 1902.",
+        "fuente": "Ministerio de Cultura — Museo Nacional y Centro de Investigación de Altamira",
+        "url_fuente": "https://www.cultura.gob.es/mnaltamira/cueva-altamira/descubrimiento.html"
+      }
+    },
+    {
+      "id": "castilla-y-leon",
+      "codigo_ine": "07",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Castilla y León",
+      "nombre_oficial": "Castilla y León",
+      "nombre_corto": "Castilla y León",
+      "capital": "Valladolid",
+      "nota_capital": "El Estatuto de Autonomía (art. 3, LO 14/2007) no declara capitalidad oficial; la Ley 13/1987 fijó en Valladolid la sede de las instituciones básicas (Cortes y Junta), mientras el TSJ radica en Burgos.",
+      "poblacion": {
+        "valor": 2419967,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 94216.91,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 25.69,
+      "provincias": [
+        "Ávila",
+        "Burgos",
+        "León",
+        "Palencia",
+        "Salamanca",
+        "Segovia",
+        "Soria",
+        "Valladolid",
+        "Zamora"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 9 provincias (la de mayor número de España).",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano. El art. 5 del Estatuto (LO 14/2007) dispone la protección específica del leonés y el respeto y protección de la lengua gallega en los lugares donde habitualmente se utiliza, sin carácter cooficial.",
+      "gentilicio": "castellanoleonés, castellanoleonesa",
+      "presidente": {
+        "nombre": "Alfonso Fernández Mañueco",
+        "cargo_oficial": "Presidente de la Junta de Castilla y León",
+        "partido": "PP",
+        "desde": "2019-07-12",
+        "mandato_actual_desde": "2026-06-11",
+        "nombramiento_boe": "Real Decreto 476/2026, de 10 de junio (BOE-A-2026-12615)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12615",
+        "portal_oficial": "https://www.jcyl.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Acueducto de Segovia",
+          "categoria": "monumento",
+          "descripcion": "Obra maestra de la ingeniería hidráulica romana construida hacia el año 50 d. C. con doble arquería de granito, declarada Patrimonio Mundial de la UNESCO en 1985.",
+          "nota_visual_papel": "Dos niveles superpuestos de arcos de medio punto sostenidos por pilares esbeltos bajo un canal horizontal continuo.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/311/"
+        },
+        {
+          "nombre": "Las Médulas (León)",
+          "categoria": "naturaleza",
+          "descripcion": "Paisaje cultural de picachos rojizos y castaños esculpido por la minería aurífera hidráulica romana del siglo I d. C., Patrimonio Mundial de la UNESCO desde 1997.",
+          "nota_visual_papel": "Grupo de agujas y crestas rocosas irregulares con bocas de galería rodeadas de copas frondosas de castaños.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/803/"
+        },
+        {
+          "nombre": "Camino de Santiago Francés (vieira y bordón)",
+          "categoria": "tradicion",
+          "descripcion": "Gran ruta histórica europea de peregrinación que recorre Castilla y León de este a oeste jalonada de catedrales, puentes y hospitales, Patrimonio Mundial UNESCO desde 1993.",
+          "nota_visual_papel": "Concha de vieira con estrías radiales cruzada sobre un bastón de peregrino con calabaza junto a un mojón.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/669/"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Lechazo asado de Castilla y León",
+        "descripcion": "Cordero lechal de razas autóctonas (Churra, Castellana u Ojalada) alimentado solo con leche materna y asado en horno de leña con agua y sal.",
+        "reconocimiento": "Indicación Geográfica Protegida (IGP) «Lechazo de Castilla y León».",
+        "fuente": "MAPA — Calidad Diferenciada",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/carnes/igp_lechazocastilla"
+      },
+      "fiesta_principal": {
+        "nombre": "Semana Santa de Valladolid",
+        "ambito": "Valladolid",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (BOE núm. 41, 16 de febrero de 1980)",
+        "descripcion": "Procesiones castellanas célebres por su sobriedad y por sacar a las calles tallas barrocas de maestros como Gregorio Fernández y Juan de Juni.",
+        "fuente": "BOE (BOE-A-1980-3772)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-3772"
+      },
+      "dato_curioso": {
+        "texto": "Es la comunidad autónoma más extensa de España (94.216,91 km² según el IGN) y alberga en la Sierra de Atapuerca (Burgos, Patrimonio Mundial UNESCO desde 2000) el registro fósil humano más antiguo y abundante de Europa.",
+        "fuente": "UNESCO World Heritage Centre (Atapuerca) / IGN",
+        "url_fuente": "https://whc.unesco.org/en/list/989/"
+      }
+    },
+    {
+      "id": "castilla-la-mancha",
+      "codigo_ine": "08",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Castilla-La Mancha",
+      "nombre_oficial": "Castilla-La Mancha",
+      "nombre_corto": "Castilla-La Mancha",
+      "capital": "Toledo",
+      "nota_capital": "El Estatuto de Autonomía (LO 9/1982) no declara capitalidad expresa; la Ley 3/1983 fijó en Toledo la sede de las Cortes y la Junta de Comunidades (el TSJ radica en Albacete).",
+      "poblacion": {
+        "valor": 2157999,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 79447.44,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 27.16,
+      "provincias": [
+        "Albacete",
+        "Ciudad Real",
+        "Cuenca",
+        "Guadalajara",
+        "Toledo"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 5 provincias.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "castellanomanchego, castellanomanchega",
+      "presidente": {
+        "nombre": "Emiliano García-Page Sánchez",
+        "cargo_oficial": "Presidente de la Junta de Comunidades de Castilla-La Mancha",
+        "partido": "PSOE",
+        "desde": "2015-07-04",
+        "mandato_actual_desde": "2023-07-08",
+        "nombramiento_boe": "Real Decreto 602/2023, de 6 de julio (BOE-A-2023-15835)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-15835",
+        "portal_oficial": "https://www.castillalamancha.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Molinos de viento de La Mancha",
+          "categoria": "monumento",
+          "descripcion": "Molinos históricos de torre cilíndrica y grandes aspas de madera en crestas como Consuegra o Campo de Criptana, símbolo de la arquitectura popular manchega y del imaginario cervantino.",
+          "nota_visual_papel": "Torre cilíndrica con caperuza cónica y cuatro aspas reticulares en cruz sobre una loma suave.",
+          "fuente": "Turismo de Castilla-La Mancha",
+          "url_fuente": "https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/molinos/toledo/molinos-de-viento-del-cerro-calderico"
+        },
+        {
+          "nombre": "Parque Nacional de las Tablas de Daimiel",
+          "categoria": "naturaleza",
+          "descripcion": "Último representante europeo del ecosistema de tablas fluviales formado por los ríos Guadiana y Cigüela, Parque Nacional desde 1973 y Humedal Ramsar.",
+          "nota_visual_papel": "Pasarela de madera sobre agua tranquila rodeada de carrizos altos y aves acuáticas en vuelo.",
+          "fuente": "MITECO — Red de Parques Nacionales",
+          "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/daimiel/ficha-tecnica.html"
+        },
+        {
+          "nombre": "Cerámica artesanal de Talavera y El Puente del Arzobispo",
+          "categoria": "cultura",
+          "descripcion": "Tradición alfarera ininterrumpida desde el siglo XVI, inscrita en 2019 por la UNESCO en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+          "nota_visual_papel": "Jarra tradicional de dos asas junto a un plato ornamental de borde festoneado con motivos vegetales estilizados.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/en/RL/artisanal-talavera-of-puebla-and-tlaxcala-mexico-and-ceramics-of-talavera-de-la-reina-and-el-puente-del-arzobispo-spain-making-process-01462"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Pisto manchego",
+        "descripcion": "Fritada tradicional de huerta cocinada lentamente con pimiento y tomate maduro en aceite de oliva, servida habitualmente con huevo.",
+        "reconocimiento": "Receta emblemática del recetario tradicional manchego documentada por Turismo de Castilla-La Mancha.",
+        "fuente": "Turismo de Castilla-La Mancha",
+        "url_fuente": "https://www.turismocastillalamancha.es/es/enogastronomia/raiz-culinaria/recetas/pisto-manchego"
+      },
+      "fiesta_principal": {
+        "nombre": "Procesión del Corpus Christi de Toledo",
+        "ambito": "Toledo",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (BOE núm. 41, 16 de febrero de 1980)",
+        "descripcion": "Procesión histórica por el casco antiguo de Toledo engalanado con toldos, tapices, flores y romero, en la que desfila la Custodia de Arfe.",
+        "fuente": "BOE (BOE-A-1980-3772)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-3772"
+      },
+      "dato_curioso": {
+        "texto": "Las minas de Almadén (Ciudad Real), inscritas en 2012 como Patrimonio Mundial de la UNESCO junto a Idrija (Eslovenia), constituyen junto con esta última los dos mayores yacimientos de mercurio del mundo.",
+        "fuente": "UNESCO World Heritage Centre",
+        "url_fuente": "https://whc.unesco.org/en/list/1313/"
+      }
+    },
+    {
+      "id": "cataluna",
+      "codigo_ine": "09",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Cataluña",
+      "nombre_oficial": "Cataluña / Catalunya",
+      "nombre_corto": "Cataluña",
+      "capital": "Barcelona",
+      "nota_capital": "Capital de Cataluña y sede permanente del Parlamento, la Presidencia de la Generalitat y el Gobierno (art. 10, LO 6/2006).",
+      "poblacion": {
+        "valor": 8206276,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 32112.65,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 255.55,
+      "provincias": [
+        "Barcelona",
+        "Girona",
+        "Lleida",
+        "Tarragona"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 4 provincias.",
+      "lenguas_oficiales": [
+        "castellano",
+        "catalán",
+        "occitano (aranés)"
+      ],
+      "lenguas_cooficiales": [
+        "catalán",
+        "occitano (aranés)"
+      ],
+      "nota_lenguas": "El catalán (lengua propia de Cataluña) y el castellano son oficiales en todo el territorio; el occitano, denominado aranés en Arán, es lengua propia de ese territorio y oficial en Cataluña (art. 6, LO 6/2006).",
+      "gentilicio": "catalán, catalana",
+      "presidente": {
+        "nombre": "Salvador Illa Roca",
+        "cargo_oficial": "Presidente de la Generalitat de Cataluña / President de la Generalitat de Catalunya",
+        "partido": "PSC-PSOE",
+        "desde": "2024-08-10",
+        "mandato_actual_desde": "2024-08-10",
+        "nombramiento_boe": "Real Decreto 839/2024, de 9 de agosto (BOE-A-2024-16602)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-16602",
+        "portal_oficial": "https://www.gencat.cat",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Basílica de la Sagrada Família",
+          "categoria": "monumento",
+          "descripcion": "Obra culminante del modernismo catalán proyectada por Antoni Gaudí en Barcelona; su fachada del Nacimiento y cripta integran el bien Patrimonio Mundial UNESCO «Obras de Antoni Gaudí».",
+          "nota_visual_papel": "Conjunto vertical de torres fusiformes caladas rematadas en pináculos escultóricos sobre pórticos puntiagudos.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/320/"
+        },
+        {
+          "nombre": "Montaña de Montserrat",
+          "categoria": "naturaleza",
+          "descripcion": "Macizo de conglomerado esculpido en agujas redondeadas, Parque Natural desde 1987 e integrado en el Geoparque Mundial UNESCO de la Cataluña Central.",
+          "nota_visual_papel": "Perfil montañoso en forma de sierra dentada con agujas y monolitos redondeados agrupados.",
+          "fuente": "Turismo de Cataluña (catalunya.com)",
+          "url_fuente": "https://www.catalunya.com/es/continguts/patrimoni-natural/parque-natural-de-la-montana-de-montserrat-17-17004-6"
+        },
+        {
+          "nombre": "Castells (torres humanas)",
+          "categoria": "tradicion",
+          "descripcion": "Torres humanas de varios pisos levantadas por las colles castelleres en plazas de Cataluña, inscritas como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2010.",
+          "nota_visual_papel": "Estructura piramidal escalonada de figuras humanas con base ancha (pinya) y figura infantil coronando la cima con una mano alzada.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/en/RL/human-towers-00364"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Calçotada (Calçot de Valls con salsa romesco)",
+        "descripcion": "Tradición culinaria catalana consistente en asar brotes tiernos de cebolla dulce (calçots) a la llama viva y degustarlos con salsa romesco.",
+        "reconocimiento": "Indicación Geográfica Protegida (IGP) «Calçot de Valls».",
+        "fuente": "MAPA — Calidad Diferenciada",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/hortalizas/igp_calcotvalls"
+      },
+      "fiesta_principal": {
+        "nombre": "La Patum de Berga",
+        "ambito": "Berga (Barcelona)",
+        "reconocimiento": "Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO (Obra Maestra 2005; Lista Representativa 2008)",
+        "descripcion": "Celebración popular de la semana del Corpus Christi con música, comparsas, figuras simbólicas tradicionales (guites, águila, gigantes y enanos) y fuego en la plaza.",
+        "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+        "url_fuente": "https://ich.unesco.org/en/RL/patum-of-berga-00156"
+      },
+      "dato_curioso": {
+        "texto": "El conjunto de iglesias románicas catalanas de la Vall de Boí (Lleida, Patrimonio Mundial UNESCO desde 2000) concentra en un estrecho valle pirenaico nueve templos románicos lombardos de los siglos XI y XII con sus esbeltos campanarios de piedra.",
+        "fuente": "UNESCO World Heritage Centre",
+        "url_fuente": "https://whc.unesco.org/en/list/988/"
+      }
+    },
+    {
+      "id": "comunitat-valenciana",
+      "codigo_ine": "10",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Comunitat Valenciana",
+      "nombre_oficial": "Comunitat Valenciana",
+      "nombre_corto": "C. Valenciana",
+      "capital": "València",
+      "nota_capital": "Sede oficial de la Generalitat en la ciudad de València (art. 5.1, LO 5/1982 reformada por LO 1/2006).",
+      "poblacion": {
+        "valor": 5532115,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 23265.23,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 237.78,
+      "provincias": [
+        "Alacant/Alicante",
+        "Castelló/Castellón",
+        "València/Valencia"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 3 provincias (denominaciones oficiales bilingües según IGN/INE).",
+      "lenguas_oficiales": [
+        "castellano",
+        "valenciano"
+      ],
+      "lenguas_cooficiales": [
+        "valenciano"
+      ],
+      "nota_lenguas": "El valenciano, lengua propia de la Comunitat Valenciana, y el castellano son ambos idiomas oficiales (art. 6, LO 5/1982).",
+      "gentilicio": "valenciano, valenciana",
+      "presidente": {
+        "nombre": "Juan Francisco Pérez Llorca",
+        "cargo_oficial": "President de la Generalitat Valenciana",
+        "partido": "PP",
+        "desde": "2025-12-02",
+        "mandato_actual_desde": "2025-12-02",
+        "nombramiento_boe": "Real Decreto 1080/2025, de 28 de noviembre (BOE-A-2025-24162)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24162",
+        "portal_oficial": "https://www.gva.es",
+        "fecha_comprobacion": "2026-12-21",
+        "nota": "Relevó a Carlos Mazón Guixot tras la dimisión de este en noviembre de 2025."
+      },
+      "simbolos": [
+        {
+          "nombre": "Ciudad de las Artes y las Ciencias (L'Hemisfèric)",
+          "categoria": "monumento",
+          "descripcion": "Complejo cultural y arquitectónico vanguardista de València diseñado por Santiago Calatrava, icono contemporáneo de la Comunitat Valenciana.",
+          "nota_visual_papel": "Estructura ovalada en forma de ojo abovedado con costillas radiales reflejada sobre una lámina de agua.",
+          "fuente": "Turismo de la Comunitat Valenciana",
+          "url_fuente": "https://www.comunitatvalenciana.com/es/valencia/valencia/parques-de-ocio/hemisferic"
+        },
+        {
+          "nombre": "Parque Natural de l'Albufera",
+          "categoria": "naturaleza",
+          "descripcion": "Humedal costero valenciano con el mayor lago de agua dulce de España, rodeado de arrozales tradicionales y barracas.",
+          "nota_visual_papel": "Barca plana tradicional impulsada con pértiga sobre agua tranquila junto a espigas de arroz y una barraca de tejado inclinado.",
+          "fuente": "Turismo de la Comunitat Valenciana",
+          "url_fuente": "https://www.comunitatvalenciana.com/es/valencia/valencia/espacios-naturales/parque-natural-de-l-albufera"
+        },
+        {
+          "nombre": "Monumento fallero (Fallas de Valencia)",
+          "categoria": "tradicion",
+          "descripcion": "Esculturas satíricas monumentales construidas colectivamente cada primavera, declaradas Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2016.",
+          "nota_visual_papel": "Figura escultórica caricaturesca (ninot) sobre pedestal escalonado rodeada de llamas estilizadas y fuegos artificiales.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/en/RL/valencia-fallas-festivity-00859"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Paella valenciana",
+        "descripcion": "Arroz tradicional cocinado en recipiente ancho y plano con verduras de la huerta, carnes tradicionales y azafrán, símbolo de reunión colectiva.",
+        "reconocimiento": "Bien de Interés Cultural (BIC) Inmaterial por la Generalitat Valenciana (Decreto 176/2021, BOE-A-2022-4133), elaborada tradicionalmente con Arroz de Valencia DOP.",
+        "fuente": "BOE (BOE-A-2022-4133) / MAPA DOP Arroz de Valencia",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-4133"
+      },
+      "fiesta_principal": {
+        "nombre": "Las Fallas de Valencia",
+        "ambito": "València y municipios de la Comunitat Valenciana",
+        "reconocimiento": "Patrimonio Cultural Inmaterial de la Humanidad UNESCO (2016) y Fiesta de Interés Turístico Internacional (1980, BOE-A-1980-3772)",
+        "descripcion": "Celebración primaveral que culmina el 19 de marzo con la plantà de monumentos falleros, mascletaes, música de bandas, ofrenda floral y la cremà.",
+        "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+        "url_fuente": "https://ich.unesco.org/en/RL/valencia-fallas-festivity-00859"
+      },
+      "dato_curioso": {
+        "texto": "El Tribunal de las Aguas de la Vega de Valencia (Patrimonio Cultural Inmaterial UNESCO desde 2009) está considerado la institución de justicia en activo más antigua de Europa y se reúne cada jueves a las 12:00 ante la Catedral de València.",
+        "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+        "url_fuente": "https://ich.unesco.org/en/RL/irrigators-tribunals-of-the-spanish-mediterranean-coast-the-council-of-wise-men-of-the-plain-of-murcia-and-the-water-tribunal-of-the-plain-of-valencia-00171"
+      }
+    },
+    {
+      "id": "extremadura",
+      "codigo_ine": "11",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Extremadura",
+      "nombre_oficial": "Extremadura",
+      "nombre_corto": "Extremadura",
+      "capital": "Mérida",
+      "nota_capital": "Capital de Extremadura y sede de la Asamblea, la Presidencia y la Junta (art. 5, LO 1/1983 reformada por LO 1/2011).",
+      "poblacion": {
+        "valor": 1055980,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 41633.6,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 25.36,
+      "provincias": [
+        "Badajoz",
+        "Cáceres"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 2 provincias (las dos más extensas de España).",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano. El Estatuto (LO 1/2011) contempla competencias autonómicas para la protección de las modalidades lingüísticas propias, sin cooficialidad.",
+      "gentilicio": "extremeño, extremeña",
+      "presidente": {
+        "nombre": "María Guardiola Martín",
+        "cargo_oficial": "Presidenta de la Comunidad Autónoma de Extremadura",
+        "partido": "PP",
+        "desde": "2023-07-17",
+        "mandato_actual_desde": "2026-04-24",
+        "nombramiento_boe": "Real Decreto 361/2026, de 22 de abril (BOE-A-2026-8873)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8873",
+        "portal_oficial": "https://www.juntaex.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Teatro Romano de Mérida",
+          "categoria": "monumento",
+          "descripcion": "Integrado en el Conjunto Arqueológico de Mérida (Patrimonio Mundial UNESCO desde 1993), emblema del legado romano de Augusta Emerita.",
+          "nota_visual_papel": "Frente escénico clásico de dos pisos de columnas sobre podio con hornacinas centrales y graderío semicircular delante.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/es/list/664"
+        },
+        {
+          "nombre": "Buitre negro en el Parque Nacional de Monfragüe",
+          "categoria": "naturaleza",
+          "descripcion": "El Parque Nacional y Reserva de la Biosfera de Monfragüe alberga una de las mayores colonias de buitre negro del mundo en el corazón de la dehesa extremeña.",
+          "nota_visual_papel": "Gran rapaz con alas anchas desplegadas en vuelo sobre un roquedo escarpado y una copa de encina.",
+          "fuente": "MITECO — Reservas de la Biosfera (Monfragüe)",
+          "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/reservas-biosfera-mab/programa-mab-espana/nuestras-reservas-de-la-biosfera/monfrague.html"
+        },
+        {
+          "nombre": "Jamón ibérico de bellota (DOP Dehesa de Extremadura)",
+          "categoria": "gastronomia",
+          "descripcion": "Producto insignia de la ganadería extensiva en las dehesas de encinas y alcornoques extremeñas, certificado bajo Denominación de Origen Protegida.",
+          "nota_visual_papel": "Pieza entera de jamón sobre jamonero acompañada de una rama de encina con bellotas.",
+          "fuente": "MAPA — Calidad Diferenciada",
+          "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/jamon/dop_jamonextremadura"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Migas extremeñas",
+        "descripcion": "Plato pastoril tradicional de pan asentado, ajos, aceite de oliva virgen extra y pimentón de la Vera, acompañado habitualmente de productos de la matanza o uvas.",
+        "reconocimiento": "Receta tradicional documentada en el recetario oficial autonómico de Extremadura.",
+        "fuente": "Turismo de Extremadura",
+        "url_fuente": "https://turismoextremadura.com/que-hacer/gastronomia"
+      },
+      "fiesta_principal": {
+        "nombre": "Semana Santa de Cáceres",
+        "ambito": "Cáceres",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (Resolución de 11 de abril de 2011, BOE-A-2011-6856)",
+        "descripcion": "Procesiones solemnes con cofradías de origen medieval y renacentista que recorren el casco histórico monumental de Cáceres, Patrimonio Mundial UNESCO.",
+        "fuente": "BOE (BOE-A-2011-6856)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-6856"
+      },
+      "dato_curioso": {
+        "texto": "Inaugurado hacia los años 16–15 a. C. por iniciativa del cónsul Marco Vipsanio Agripa en Augusta Emerita, el Teatro Romano de Mérida sigue acogiendo representaciones escénicas más de dos mil años después.",
+        "fuente": "UNESCO World Heritage Centre (Conjunto Arqueológico de Mérida)",
+        "url_fuente": "https://whc.unesco.org/es/list/664"
+      }
+    },
+    {
+      "id": "galicia",
+      "codigo_ine": "12",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Galicia",
+      "nombre_oficial": "Galicia",
+      "nombre_corto": "Galicia",
+      "capital": "Santiago de Compostela",
+      "nota_capital": "Sede de las instituciones autonómicas (Parlamento y Xunta) fijada por la Ley 1/1982 conforme al art. 8 del Estatuto (LO 1/1981); el TSXG radica en A Coruña.",
+      "poblacion": {
+        "valor": 2729828,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 29583.91,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 92.27,
+      "provincias": [
+        "A Coruña",
+        "Lugo",
+        "Ourense",
+        "Pontevedra"
+      ],
+      "nota_provincias": "Comunidad autónoma pluriprovincial integrada por 4 provincias.",
+      "lenguas_oficiales": [
+        "castellano",
+        "gallego"
+      ],
+      "lenguas_cooficiales": [
+        "gallego"
+      ],
+      "nota_lenguas": "El gallego, lengua propia de Galicia, y el castellano son ambos idiomas oficiales en todo el territorio (art. 5, LO 1/1981).",
+      "gentilicio": "gallego, gallega",
+      "presidente": {
+        "nombre": "Alfonso Rueda Valenzuela",
+        "cargo_oficial": "Presidente de la Xunta de Galicia",
+        "partido": "PP",
+        "desde": "2022-05-14",
+        "mandato_actual_desde": "2024-04-13",
+        "nombramiento_boe": "Real Decreto 380/2024, de 11 de abril (BOE-A-2024-7204)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-7204",
+        "portal_oficial": "https://www.xunta.gal",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Catedral de Santiago de Compostela",
+          "categoria": "monumento",
+          "descripcion": "Meta histórica del Camino de Santiago y eje de la Ciudad Vieja compostelana, declarada Patrimonio Mundial de la UNESCO en 1985.",
+          "nota_visual_papel": "Fachada monumental con dos torres gemelas rematadas en chapiteles, cuerpo central escalonado y doble escalinata frontal.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/347/"
+        },
+        {
+          "nombre": "Hórreo gallego",
+          "categoria": "tradicion",
+          "descripcion": "Granero tradicional de piedra o madera elevado sobre pilares (pés) para airear y proteger las cosechas, seña del paisaje rural y costero de Galicia.",
+          "nota_visual_papel": "Construcción alargada sobre pilares con tornarratos, muros con ranuras de ventilación, tejado a dos aguas y cruz en el remate.",
+          "fuente": "Turismo de Galicia (Xunta de Galicia)",
+          "url_fuente": "https://www.turismo.gal/que-visitar/destacados/horreos-pazos-e-cruceiros/horreos?langId=es_ES"
+        },
+        {
+          "nombre": "Islas Cíes (Parque Nacional das Illas Atlánticas)",
+          "categoria": "naturaleza",
+          "descripcion": "Archipiélago de las Rías Baixas integrado en el Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia, célebre por sus acantilados y la playa de Rodas.",
+          "nota_visual_papel": "Dos perfiles insulares montañosos unidos por una lengua curva de arena, con un faro en lo alto del acantilado.",
+          "fuente": "MITECO — Red de Parques Nacionales",
+          "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/islas-atlanticas.html"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Polbo á feira (Pulpo á feira)",
+        "descripcion": "Pulpo cocido tradicionalmente en calderas de cobre, cortado con tijeras sobre plato de madera y aliñado con sal gruesa, pimentón y aceite de oliva.",
+        "reconocimiento": "Plato emblemático de las ferias y fiestas gastronómicas gallegas documentado por Turismo de Galicia.",
+        "fuente": "Turismo de Galicia (Xunta de Galicia)",
+        "url_fuente": "https://www.turismo.gal/todos-os-plans/detalle-plan?nid=190227000259&langId=es_ES"
+      },
+      "fiesta_principal": {
+        "nombre": "A Rapa das Bestas de Sabucedo",
+        "ambito": "Sabucedo, A Estrada (Pontevedra)",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (Resolución de 21 de junio de 2007, BOE-A-2007-14205)",
+        "descripcion": "Tradición ancestral del primer fin de semana de julio en la que se reúnen los caballos salvajes del monte en el curro para cortarles las crines y cuidarlos solo con las manos.",
+        "fuente": "BOE (BOE-A-2007-14205)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-14205"
+      },
+      "dato_curioso": {
+        "texto": "La Torre de Hércules en A Coruña, levantada por los romanos a finales del siglo I d. C. y declarada Patrimonio Mundial UNESCO en 2009, es el único faro romano del mundo que sigue en funcionamiento.",
+        "fuente": "UNESCO World Heritage Centre",
+        "url_fuente": "https://whc.unesco.org/en/list/1312/"
+      }
+    },
+    {
+      "id": "madrid",
+      "codigo_ine": "13",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Comunidad de Madrid",
+      "nombre_oficial": "Comunidad de Madrid",
+      "nombre_corto": "Madrid",
+      "capital": "Madrid",
+      "nota_capital": "Capital de la Comunidad de Madrid y sede de sus instituciones (arts. 5 y 6, LO 3/1983), además de capital del Estado.",
+      "poblacion": {
+        "valor": 7162167,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 8027.47,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 892.21,
+      "provincias": [
+        "Madrid"
+      ],
+      "nota_provincias": "Comunidad autónoma uniprovincial.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "madrileño, madrileña",
+      "presidente": {
+        "nombre": "Isabel Natividad Díaz Ayuso",
+        "cargo_oficial": "Presidenta de la Comunidad de Madrid",
+        "partido": "PP",
+        "desde": "2019-08-19",
+        "mandato_actual_desde": "2023-06-23",
+        "nombramiento_boe": "Real Decreto 542/2023, de 22 de junio (BOE-A-2023-14826)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14826",
+        "portal_oficial": "https://www.comunidad.madrid",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Puerta de Alcalá",
+          "categoria": "monumento",
+          "descripcion": "Arco triunfal neoclásico del siglo XVIII integrado en el «Paisaje de la Luz» (Paseo del Prado y Buen Retiro), declarado Patrimonio Mundial de la UNESCO en 2021.",
+          "nota_visual_papel": "Puerta monumental de cinco vanos (tres arcos centrales de medio punto y dos laterales adintelados) rematada con frontón triangular.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/es/list/1618"
+        },
+        {
+          "nombre": "El Oso y el Madroño",
+          "categoria": "cultura",
+          "descripcion": "Escultura emblemática de la Puerta del Sol (obra de Antonio Navarro Santafé, 1967) que representa los símbolos heráldicos históricos de la villa de Madrid.",
+          "nota_visual_papel": "Oso erguido sobre sus patas traseras apoyando las delanteras en el tronco de un árbol de copa redondeada con frutos.",
+          "fuente": "Ayuntamiento de Madrid — Patrimonio y Paisaje",
+          "url_fuente": "https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Oso-y-Madrono/?vgnextfmt=default&vgnextoid=e608091d1b9c4510091d1b9c45102e085a0aRCRD&vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD"
+        },
+        {
+          "nombre": "Sierra de Guadarrama",
+          "categoria": "naturaleza",
+          "descripcion": "Macizo montañoso del Sistema Central protegido como Parque Nacional, gran referente natural de alta montaña, pinares y relieves graníticos de la Comunidad de Madrid.",
+          "nota_visual_papel": "Perfil escarpado de cumbres rocosas graníticas con pinos de alta montaña en la base.",
+          "fuente": "MITECO — Red de Parques Nacionales",
+          "url_fuente": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/guadarrama.html"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Cocido madrileño",
+        "descripcion": "Guiso tradicional de garbanzos, verduras y carnes servido habitualmente en tres vuelcos (sopa, garbanzos con verdura y carnes).",
+        "reconocimiento": "Declarado Bien de Interés Cultural (BIC) en la categoría de Patrimonio Inmaterial por la Comunidad de Madrid en febrero de 2026.",
+        "fuente": "Comunidad de Madrid",
+        "url_fuente": "https://www.comunidad.madrid/noticias/2026/02/04/comunidad-madrid-declara-bien-interes-cultural-cocido-madrileno-preservar-su-legado"
+      },
+      "fiesta_principal": {
+        "nombre": "El Motín de Aranjuez",
+        "ambito": "Aranjuez",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (Resolución de 23 de julio de 2014, BOE-A-2014-8344)",
+        "descripcion": "Fiesta de septiembre que rememora con escenificaciones populares los sucesos históricos de 1808 en Aranjuez junto a actividades culturales y fluviales en el Tajo.",
+        "fuente": "BOE (BOE-A-2014-8344)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-8344"
+      },
+      "dato_curioso": {
+        "texto": "El «Paisaje de la Luz» (Paseo del Prado y el Buen Retiro), inscrito como Patrimonio Mundial por la UNESCO en 2021, ocupa 190 hectáreas urbanas de las cuales el 75 % son espacios verdes dedicados históricamente a las artes, las ciencias y el paseo.",
+        "fuente": "UNESCO World Heritage Centre",
+        "url_fuente": "https://whc.unesco.org/es/list/1618"
+      }
+    },
+    {
+      "id": "murcia",
+      "codigo_ine": "14",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Región de Murcia",
+      "nombre_oficial": "Región de Murcia",
+      "nombre_corto": "Murcia",
+      "capital": "Murcia",
+      "nota_capital": "Capital y sede de los órganos institucionales en Murcia, excepto la Asamblea Regional, cuya sede se fija en Cartagena (art. 5, LO 4/1982).",
+      "poblacion": {
+        "valor": 1605838,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 11316.17,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 141.91,
+      "provincias": [
+        "Murcia"
+      ],
+      "nota_provincias": "Comunidad autónoma uniprovincial.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "murciano, murciana",
+      "presidente": {
+        "nombre": "Fernando López Miras",
+        "cargo_oficial": "Presidente de la Región de Murcia",
+        "partido": "PP",
+        "desde": "2017-05-03",
+        "mandato_actual_desde": "2023-09-11",
+        "nombramiento_boe": "Real Decreto 752/2023, de 7 de septiembre (BOE-A-2023-19118)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-19118",
+        "portal_oficial": "https://www.carm.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Catedral de Murcia",
+          "categoria": "monumento",
+          "descripcion": "Referente monumental de la capital murciana, célebre por su fachada barroca y su esbelta torre campanario de más de 90 metros de altura.",
+          "nota_visual_papel": "Torre campanario esbelta de cuerpos superpuestos coronada por cúpula y linterna junto a una portada barroca ondulada.",
+          "fuente": "Turismo Región de Murcia",
+          "url_fuente": "https://www.turismoregiondemurcia.es/es/ciudad_cultural/"
+        },
+        {
+          "nombre": "Mar Menor",
+          "categoria": "naturaleza",
+          "descripcion": "Gran laguna costera de agua salada separada del mar Mediterráneo por la barra arenosa de La Manga, icono geográfico y marítimo de la Región de Murcia.",
+          "nota_visual_papel": "Lengua arenosa estrecha entre dos láminas de agua con barcas de vela latina navegando en primer plano.",
+          "fuente": "Turismo Región de Murcia (ITREM)",
+          "url_fuente": "https://www.turismoregiondemurcia.es/es/ruta_mar_menor_y_la_manga/"
+        },
+        {
+          "nombre": "Los Caballos del Vino",
+          "categoria": "tradicion",
+          "descripcion": "Expresión festiva y artesanal de Caravaca de la Cruz inscrita en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO en 2020.",
+          "nota_visual_papel": "Caballo en carrera ataviado con un manto ceremonial bordado flanqueado por caballistas hacia un castillo elevado.",
+          "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+          "url_fuente": "https://ich.unesco.org/es/RL/los-caballos-del-vino-00860"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Caldero del Mar Menor",
+        "descripcion": "Arroz caldoso marinero cocinado en caldero con caldo concentrado de pescado de roca (morralla) y ñora, servido tradicionalmente con el pescado aparte y alioli.",
+        "reconocimiento": "Receta emblemática de la cocina costera murciana documentada por Turismo Región de Murcia, ligada al Arroz de Calasparra DOP.",
+        "fuente": "Turismo Región de Murcia",
+        "url_fuente": "https://blog.turismoregiondemurcia.es/es/turismo/caldero"
+      },
+      "fiesta_principal": {
+        "nombre": "Los Caballos del Vino",
+        "ambito": "Caravaca de la Cruz",
+        "reconocimiento": "Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO (diciembre de 2020)",
+        "descripcion": "Celebrados del 1 al 3 de mayo (acto central el 2 de mayo) dentro de las fiestas de la Santísima y Vera Cruz, combinan el concurso de mantos bordados con una carrera contrarreloj hacia el castillo.",
+        "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+        "url_fuente": "https://ich.unesco.org/es/RL/los-caballos-del-vino-00860"
+      },
+      "dato_curioso": {
+        "texto": "El Consejo de Hombres Buenos de la Huerta de Murcia, con orígenes en época andalusí, sigue resolviendo conflictos de riego de forma oral y pública, y fue declarado Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2009.",
+        "fuente": "UNESCO — Patrimonio Cultural Inmaterial",
+        "url_fuente": "https://ich.unesco.org/es/RL/tribunales-de-regantes-del-mediterraneo-espanol-el-consejo-de-hombres-buenos-de-la-huerta-de-murcia-y-el-tribunal-de-las-aguas-de-la-huerta-de-valencia-00171"
+      }
+    },
+    {
+      "id": "navarra",
+      "codigo_ine": "15",
+      "tipo": "comunidad_autonoma",
+      "nombre": "Comunidad Foral de Navarra",
+      "nombre_oficial": "Comunidad Foral de Navarra",
+      "nombre_corto": "Navarra",
+      "capital": "Pamplona",
+      "nota_capital": "Capital de Navarra según el art. 8 de la LORAFNA (LO 13/1982); en toponimia bilingüe oficial IGN/NGMEP figura como Pamplona/Iruña.",
+      "poblacion": {
+        "valor": 689970,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 10392.16,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 66.39,
+      "provincias": [
+        "Navarra"
+      ],
+      "nota_provincias": "Comunidad foral uniprovincial.",
+      "lenguas_oficiales": [
+        "castellano",
+        "euskera"
+      ],
+      "lenguas_cooficiales": [
+        "euskera"
+      ],
+      "nota_lenguas": "El castellano es oficial en toda Navarra; el euskera tiene carácter de lengua oficial exclusivamente en las zonas vascoparlantes (zona vascófona) conforme al art. 9 de la LORAFNA (LO 13/1982).",
+      "gentilicio": "navarro, navarra",
+      "presidente": {
+        "nombre": "María Victoria Chivite Navascués",
+        "cargo_oficial": "Presidenta de la Comunidad Foral de Navarra",
+        "partido": "PSN-PSOE",
+        "desde": "2019-08-06",
+        "mandato_actual_desde": "2023-08-17",
+        "nombramiento_boe": "Real Decreto 727/2023, de 16 de agosto (BOE-A-2023-18498)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-18498",
+        "portal_oficial": "https://www.navarra.es",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Palacio Real de Olite",
+          "categoria": "monumento",
+          "descripcion": "Palacio-castillo gótico del siglo XV impulsado por Carlos III el Noble, antigua sede de la corte del Reino de Navarra e icono arquitectónico de la comunidad.",
+          "nota_visual_papel": "Castillo palaciego escalonado con torres almenadas, tejados cónicos apuntados y galerías de arcos ojivales.",
+          "fuente": "Turismo de Navarra (Visit Navarra)",
+          "url_fuente": "https://www.visitnavarra.es/es/olite"
+        },
+        {
+          "nombre": "Castildetierra en las Bardenas Reales",
+          "categoria": "naturaleza",
+          "descripcion": "Singular formación erosiva en el paisaje semidesértico de las Bardenas Reales, Parque Natural y Reserva de la Biosfera UNESCO desde 2000.",
+          "nota_visual_papel": "Columna rocosa erosionada en forma de chimenea natural coronada por una losa plana sobre terrazas áridas.",
+          "fuente": "Turismo de Navarra (Visit Navarra)",
+          "url_fuente": "https://www.visitnavarra.es/es/bardenas-reales"
+        },
+        {
+          "nombre": "Puente románico del Camino de Santiago en Navarra",
+          "categoria": "cultura",
+          "descripcion": "Puerta histórica del Camino Francés en la península (Roncesvalles, Pamplona y Puente la Reina), parte de los Caminos de Santiago Patrimonio Mundial UNESCO desde 1993.",
+          "nota_visual_papel": "Puente románico de varios arcos de medio punto sobre un río acompañado de una vieira y un bordón de peregrino.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/es/list/669"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Pimientos del Piquillo de Lodosa",
+        "descripcion": "Pimientos dulces de pequeño tamaño cultivados en ocho municipios de la Ribera navarra, asados a llama directa y pelados a mano, servidos solos o rellenos.",
+        "reconocimiento": "Denominación de Origen Protegida (DOP) «Pimiento del Piquillo de Lodosa».",
+        "fuente": "MAPA — Calidad Diferenciada",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/hortalizas/dop_pimientopiquillo"
+      },
+      "fiesta_principal": {
+        "nombre": "Fiestas de San Fermín (Sanfermines)",
+        "ambito": "Pamplona",
+        "reconocimiento": "Fiesta de Interés Turístico Internacional (BOE núm. 41, 16 de febrero de 1980)",
+        "descripcion": "Celebración internacional del 6 al 14 de julio que arranca con el chupinazo y reúne gigantes y cabezudos, procesión, encierros y el Pobre de mí.",
+        "fuente": "BOE (BOE-A-1980-3772)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-3772"
+      },
+      "dato_curioso": {
+        "texto": "En la misma comunidad conviven el paisaje semidesértico de las Bardenas Reales (Reserva de la Biosfera UNESCO) y la Selva de Irati, el segundo hayedo-abetal más extenso y mejor conservado de Europa tras la Selva Negra.",
+        "fuente": "Turismo de Navarra (Visit Navarra) / MITECO",
+        "url_fuente": "https://www.visitnavarra.es/es/selva-de-irati"
+      }
+    },
+    {
+      "id": "pais-vasco",
+      "codigo_ine": "16",
+      "tipo": "comunidad_autonoma",
+      "nombre": "País Vasco",
+      "nombre_oficial": "País Vasco / Euskadi",
+      "nombre_corto": "País Vasco",
+      "capital": "Vitoria-Gasteiz",
+      "nota_capital": "El Estatuto de Gernika (art. 4, LO 3/1979) no declara capital oficial; la Ley 1/1980 del Parlamento Vasco fijó en Vitoria-Gasteiz la sede de las instituciones comunes de la Comunidad Autónoma.",
+      "poblacion": {
+        "valor": 2253927,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 7234.27,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 311.56,
+      "provincias": [
+        "Araba/Álava",
+        "Bizkaia",
+        "Gipuzkoa"
+      ],
+      "nota_provincias": "Comunidad autónoma integrada por 3 territorios históricos/provincias (denominaciones oficiales según IGN/INE).",
+      "lenguas_oficiales": [
+        "castellano",
+        "euskera"
+      ],
+      "lenguas_cooficiales": [
+        "euskera"
+      ],
+      "nota_lenguas": "El euskera, lengua propia del Pueblo Vasco, tiene junto con el castellano carácter de lengua oficial en todo Euskadi (art. 6, LO 3/1979).",
+      "gentilicio": "vasco, vasca",
+      "presidente": {
+        "nombre": "Imanol Pradales Gil",
+        "cargo_oficial": "Presidente del Gobierno Vasco / Lehendakari",
+        "partido": "EAJ-PNV",
+        "desde": "2024-06-22",
+        "mandato_actual_desde": "2024-06-22",
+        "nombramiento_boe": "Real Decreto 586/2024, de 21 de junio (BOE-A-2024-12645)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12645",
+        "portal_oficial": "https://www.euskadi.eus",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Puente de Vizcaya (Puente Colgante)",
+          "categoria": "monumento",
+          "descripcion": "Obra maestra de la arquitectura del hierro inaugurada en 1893 entre Portugalete y Getxo, primer puente transbordador del mundo y Patrimonio Mundial UNESCO desde 2006.",
+          "nota_visual_papel": "Dos torres metálicas en celosía unidas por una pasarela horizontal elevada de la que cuelga una barquilla sobre la ría.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/1217/"
+        },
+        {
+          "nombre": "San Juan de Gaztelugatxe",
+          "categoria": "naturaleza",
+          "descripcion": "Islote costero de Bizkaia unido a tierra firme por un puente de piedra y una escalinata serpenteante de 241 peldaños coronada por una ermita frente al Cantábrico.",
+          "nota_visual_papel": "Peñón marino escarpado coronado por una pequeña ermita y unido al acantilado mediante puente de arcos y escalinata en zigzag.",
+          "fuente": "Turismo Euskadi (Gobierno Vasco)",
+          "url_fuente": "https://turismo.euskadi.eus/es/san-juan-de-gaztelugatxe/webtur00-recursostop/es/"
+        },
+        {
+          "nombre": "Pelota vasca (Cesta punta)",
+          "categoria": "tradicion",
+          "descripcion": "Deporte tradicional por excelencia en Euskadi, practicado en frontones emblemáticos en modalidades como pelota mano, pala y cesta punta.",
+          "nota_visual_papel": "Cesta curva alargada de mimbre (xistera) junto a una pelota frente al muro numerado de un frontón.",
+          "fuente": "Turismo Euskadi (Gobierno Vasco)",
+          "url_fuente": "https://turismo.euskadi.eus/webtur00-pagcont/es/contenidos/informacion/deporte_vasco/es_def/pelota_Vasca.html"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Marmitako",
+        "descripcion": "Guiso marinero tradicional de bonito del norte, patatas, cebolla, pimiento verde y pimiento choricero originario de los pescadores en alta mar.",
+        "reconocimiento": "Plato insignia del patrimonio gastronómico vasco documentado por Turismo Euskadi.",
+        "fuente": "Turismo Euskadi (Gobierno Vasco)",
+        "url_fuente": "https://turismo.euskadi.eus/es/platos-pinchos/marmitako/webtur00-content/es/"
+      },
+      "fiesta_principal": {
+        "nombre": "Tamborrada de San Sebastián (Donostia)",
+        "ambito": "San Sebastián / Donostia",
+        "reconocimiento": "Fiesta de Interés Turístico (BOE de 1 de junio de 1965)",
+        "descripcion": "Cada 20 de enero, durante 24 horas ininterrumpidas, compañías de tamborreros y cocineros recorren la ciudad al son de tambores y barriles tras la izada de la bandera.",
+        "fuente": "BOE (1 de junio de 1965)",
+        "url_fuente": "https://www.boe.es/boe/dias/1965/06/01/pdfs/A07908-07909.pdf"
+      },
+      "dato_curioso": {
+        "texto": "Inaugurado en 1893 con 45 metros de altura y 160 metros de luz, el Puente de Vizcaya (diseñado por Alberto Palacio) fue el primer puente transbordador metálico del mundo y sigue en uso diario tras más de 130 años.",
+        "fuente": "UNESCO World Heritage Centre",
+        "url_fuente": "https://whc.unesco.org/en/list/1217/"
+      }
+    },
+    {
+      "id": "la-rioja",
+      "codigo_ine": "17",
+      "tipo": "comunidad_autonoma",
+      "nombre": "La Rioja",
+      "nombre_oficial": "La Rioja",
+      "nombre_corto": "La Rioja",
+      "capital": "Logroño",
+      "nota_capital": "Capital oficial de la Comunidad Autónoma según el art. 4 del Estatuto de Autonomía (LO 3/1982).",
+      "poblacion": {
+        "valor": 329817,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 5045.09,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 65.37,
+      "provincias": [
+        "La Rioja"
+      ],
+      "nota_provincias": "Comunidad autónoma uniprovincial.",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "riojano, riojana",
+      "presidente": {
+        "nombre": "Gonzalo Capellán de Miguel",
+        "cargo_oficial": "Presidente de la Comunidad Autónoma de La Rioja",
+        "partido": "PP",
+        "desde": "2023-06-30",
+        "mandato_actual_desde": "2023-06-30",
+        "nombramiento_boe": "Real Decreto 566/2023, de 28 de junio (BOE-A-2023-15140)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-15140",
+        "portal_oficial": "https://www.larioja.org",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "simbolos": [
+        {
+          "nombre": "Monasterios de San Millán de Yuso y Suso",
+          "categoria": "monumento",
+          "descripcion": "Conjunto monástico de San Millán de la Cogolla inscrito como Patrimonio Mundial de la UNESCO en 1997, ligado a los orígenes escritos del castellano y el euskera.",
+          "nota_visual_papel": "Monasterio con torre campanario y portada de arcos al pie de la sierra acompañado de un códice medieval abierto.",
+          "fuente": "UNESCO World Heritage Centre",
+          "url_fuente": "https://whc.unesco.org/en/list/805/"
+        },
+        {
+          "nombre": "Viñedos y barrica de vino DOCa Rioja",
+          "categoria": "gastronomia",
+          "descripcion": "Icono del paisaje agrario y la cultura vitivinícola riojana, amparada por la Denominación de Origen Calificada (DOCa) Rioja.",
+          "nota_visual_papel": "Barrica de madera con racimo de uvas, copa de vino y líneas de cepas sobre colinas suaves.",
+          "fuente": "MAPA — Calidad Diferenciada (DOCa Rioja)",
+          "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/vcprd/dop_rioja"
+        },
+        {
+          "nombre": "Icnitas de dinosaurios de La Rioja",
+          "categoria": "naturaleza",
+          "descripcion": "Más de cien yacimientos de huellas fósiles de dinosaurios del Cretácico Inferior en la Reserva de la Biosfera UNESCO de los valles del Leza, Jubera, Cidacos y Alhama.",
+          "nota_visual_papel": "Losa de roca con huellas tridáctilas de dinosaurio marcadas junto a la silueta de un dinosaurio bípedo.",
+          "fuente": "Gobierno de La Rioja — Reserva de la Biosfera",
+          "url_fuente": "https://www.larioja.org/medio-ambiente/es/reserva-biosfera/valores/naturaleza/valores-naturales/icnitas"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Patatas a la riojana",
+        "descripcion": "Guiso tradicional de patatas chascadas cocinadas lentamente con chorizo riojano, pimiento choricero o pimentón, cebolla y ajo.",
+        "reconocimiento": "Receta emblema de la gastronomía riojana elaborada tradicionalmente con Chorizo Riojano IGP.",
+        "fuente": "MAPA — IGP Chorizo Riojano",
+        "url_fuente": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/detalle/embu_otros/igp_chorizo_riojano"
+      },
+      "fiesta_principal": {
+        "nombre": "Batalla del Vino de Haro",
+        "ambito": "Haro",
+        "reconocimiento": "Fiesta de Interés Turístico Nacional (Resolución de 22 de marzo de 2011, BOE-A-2011-6071)",
+        "descripcion": "Multitudinaria romería celebrada el 29 de junio en los Riscos de Bilibio en la que los participantes se empapan con vino tinto celebrando la tradición vinícola.",
+        "fuente": "BOE (BOE-A-2011-6071)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-6071"
+      },
+      "dato_curioso": {
+        "texto": "Los Monasterios de San Millán de Yuso y Suso (Patrimonio Mundial UNESCO desde 1997) custodiaron las Glosas Emilianenses, anotaciones medievales que recogen los primeros testimonios escritos conocidos tanto del castellano como del euskera.",
+        "fuente": "UNESCO World Heritage Centre",
+        "url_fuente": "https://whc.unesco.org/en/list/805/"
+      }
+    },
+    {
+      "id": "ceuta",
+      "codigo_ine": "18",
+      "tipo": "ciudad_autonoma",
+      "nombre": "Ceuta",
+      "nombre_oficial": "Ciudad de Ceuta",
+      "nombre_corto": "Ceuta",
+      "capital": "Ceuta",
+      "nota_capital": "Ciudad autónoma (LO 1/1995) sin división territorial municipal o provincial diferenciada.",
+      "poblacion": {
+        "valor": 84129,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 19.87,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 4233.97,
+      "provincias": [],
+      "nota_provincias": "Ciudad autónoma sin división provincial (código territorial INE 51).",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "ceutí",
+      "presidente": {
+        "nombre": "Juan Jesús Vivas Lara",
+        "cargo_oficial": "Presidente de la Ciudad de Ceuta",
+        "partido": "PP",
+        "desde": "2001-02-10",
+        "mandato_actual_desde": "2023-06-22",
+        "nombramiento_boe": "Real Decreto 523/2023, de 19 de junio (BOE-A-2023-14604)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14604",
+        "portal_oficial": "https://www.ceuta.es",
+        "fecha_comprobacion": "2026-12-21",
+        "nota": "Ostenta también la condición de Alcalde-Presidente conforme al Estatuto de Autonomía de Ceuta."
+      },
+      "simbolos": [
+        {
+          "nombre": "Murallas Reales y Foso de San Felipe",
+          "categoria": "monumento",
+          "descripcion": "Conjunto defensivo monumental (BIC) con orígenes bizantinos y califales y reformas renacentistas del siglo XVI, atravesado por un foso navegable de agua salada.",
+          "nota_visual_papel": "Baluartes y murallas almenadas de piedra cruzados por un puente de arcos sobre un canal de agua con una pequeña barca.",
+          "fuente": "Turismo de Ceuta",
+          "url_fuente": "https://turismodeceuta.com/ceuta/nuestras-perlas/ciudad-amurallada/"
+        },
+        {
+          "nombre": "Casa de los Dragones",
+          "categoria": "cultura",
+          "descripcion": "Edificio singular de principios del siglo XX en el centro de Ceuta, célebre por las esculturas de dragones alados que coronan su fachada.",
+          "nota_visual_papel": "Edificio esquinero urbano con cúpula rematada y siluetas de dragones alados sobre la cornisa superior.",
+          "fuente": "Turismo de Ceuta",
+          "url_fuente": "https://turismodeceuta.com/conoce-ceuta-en-un-fin-de-semana/"
+        },
+        {
+          "nombre": "Monte Hacho",
+          "categoria": "naturaleza",
+          "descripcion": "Promontorio costero de la península de la Almina que se alza sobre el Estrecho de Gibraltar entre el Mediterráneo y el Atlántico, coronado por una fortaleza histórica.",
+          "nota_visual_papel": "Silueta de monte costero sobre el mar con una fortaleza almenada en la cima mirando al estrecho.",
+          "fuente": "Turismo de Ceuta",
+          "url_fuente": "https://turismodeceuta.com/ceuta/nuestras-perlas/ciudad-amurallada/"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Pinchitos morunos",
+        "descripcion": "Brochetas de carne marinada con comino, pimentón y especias aromáticas asadas a la brasa, emblema del mestizaje gastronómico ceutí junto a los pescados del Estrecho.",
+        "reconocimiento": "Tradición culinaria local documentada oficialmente por Turismo de Ceuta (sin DOP/IGP estatal registrada).",
+        "fuente": "Turismo de Ceuta",
+        "url_fuente": "https://turismodeceuta.com/delicias-gastronomicas-de-verano-los-pinchitos-morunos/"
+      },
+      "fiesta_principal": {
+        "nombre": "Fiestas Patronales de Santa María de África",
+        "ambito": "Ciudad Autónoma de Ceuta",
+        "reconocimiento": "Fiestas Patronales oficiales de la Ciudad Autónoma de Ceuta (sin declaración estatal de Interés Turístico Nacional o Internacional en el BOE)",
+        "descripcion": "Celebración de principios de agosto (días centrales 4 y 5) que combina la ofrenda floral y procesión de la Patrona con el recinto ferial en los Bajos de la Marina.",
+        "fuente": "Turismo de Ceuta",
+        "url_fuente": "https://turismodeceuta.com/ceuta/conoce-ceuta/cuatro-culturas/la-patrona-de-ceuta/"
+      },
+      "dato_curioso": {
+        "texto": "El Foso de San Felipe de las Murallas Reales de Ceuta, excavado en su forma navegable en el siglo XVI, es un canal marítimo de agua salada que comunica las bahías norte y sur y permitía aislar la península de la Almina como una isla.",
+        "fuente": "Turismo de Ceuta",
+        "url_fuente": "https://turismodeceuta.com/ceuta/nuestras-perlas/ciudad-amurallada/"
+      }
+    },
+    {
+      "id": "melilla",
+      "codigo_ine": "19",
+      "tipo": "ciudad_autonoma",
+      "nombre": "Melilla",
+      "nombre_oficial": "Ciudad de Melilla",
+      "nombre_corto": "Melilla",
+      "capital": "Melilla",
+      "nota_capital": "Ciudad autónoma (LO 2/1995) sin división territorial municipal o provincial diferenciada.",
+      "poblacion": {
+        "valor": 86715,
+        "anio": 2026,
+        "fecha_referencia": "2026-01-01",
+        "fuente": "INE — Censo Anual de Población (a 1 de enero de 2026, tabla 67988)",
+        "url_fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=67988",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "superficie_km2": 14.24,
+      "superficie_fuente": {
+        "organismo": "Instituto Geográfico Nacional (IGN — BDDAE / NGMEP)",
+        "revision": "2025-10-23",
+        "url_fuente": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_CCAA.xlsx",
+        "fecha_comprobacion": "2026-12-21"
+      },
+      "densidad_hab_km2": 6089.54,
+      "provincias": [],
+      "nota_provincias": "Ciudad autónoma sin división provincial (código territorial INE 52).",
+      "lenguas_oficiales": [
+        "castellano"
+      ],
+      "lenguas_cooficiales": [],
+      "nota_lenguas": "Única lengua oficial: castellano (art. 3 CE). Sin lenguas cooficiales.",
+      "gentilicio": "melillense",
+      "presidente": {
+        "nombre": "Juan José Imbroda Ortiz",
+        "cargo_oficial": "Presidente de la Ciudad de Melilla",
+        "partido": "PP",
+        "desde": "2023-07-08",
+        "mandato_actual_desde": "2023-07-08",
+        "nombramiento_boe": "Real Decreto 605/2023, de 7 de julio (BOE-A-2023-15836)",
+        "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-15836",
+        "portal_oficial": "https://www.melilla.es",
+        "fecha_comprobacion": "2026-12-21",
+        "nota": "Etapa actual ininterrumpida desde 2023-07-08 (previamente presidió Melilla entre 2000 y 2019). Ostenta también la condición de Alcalde-Presidente."
+      },
+      "simbolos": [
+        {
+          "nombre": "Melilla la Vieja",
+          "categoria": "monumento",
+          "descripcion": "Ciudadela fortificada erigida desde el siglo XV sobre el peñón de la antigua Rusadir fenicia y romana, compuesta por cuatro recintos amurallados frente al Mediterráneo.",
+          "nota_visual_papel": "Peñón costero sobre el mar coronado por murallas escalonadas, baluartes, puertas fortificadas y un faro en la cima.",
+          "fuente": "Turismo de Melilla",
+          "url_fuente": "https://www.melillaturismo.com/descubre/melilla-la-vieja/"
+        },
+        {
+          "nombre": "Arquitectura Modernista del Ensanche",
+          "categoria": "cultura",
+          "descripcion": "Conjunto arquitectónico del «Triángulo de Oro» melillense, impulsado desde 1909 por Enrique Nieto —discípulo de la escuela de Gaudí— con cientos de fachadas modernistas y art déco.",
+          "nota_visual_papel": "Fachada urbana esquinera con miradores curvos, cúpula bulbosa y motivos ornamentales florales y geométricos.",
+          "fuente": "Turismo de Melilla",
+          "url_fuente": "https://www.melillaturismo.com/descubre/arquitectura/"
+        },
+        {
+          "nombre": "Ensenada de los Galápagos",
+          "categoria": "naturaleza",
+          "descripcion": "Cala natural resguardada por acantilados y formaciones rocosas a los pies de Melilla la Vieja, rincón emblemático del litoral melillense en el mar de Alborán.",
+          "nota_visual_papel": "Cala semicircular rodeada de paredes rocosas y un arco natural de piedra abierto hacia el mar.",
+          "fuente": "Turismo de Melilla",
+          "url_fuente": "https://www.melillaturismo.com/listing/ensenada-de-los-galápagos/25539102/"
+        }
+      ],
+      "plato_tipico": {
+        "nombre": "Cuscús melillense y cocina marinera del mar de Alborán",
+        "descripcion": "Gastronomía de cruce de las cuatro culturas de la ciudad que une el cuscús tradicional especiado con el pescado fresco del mar de Alborán y el té con hierbabuena.",
+        "reconocimiento": "Tradición culinaria intercultural documentada oficialmente por Turismo de Melilla (sin DOP/IGP estatal registrada).",
+        "fuente": "Turismo de Melilla",
+        "url_fuente": "https://www.melillaturismo.com/descubre/gastronomia/"
+      },
+      "fiesta_principal": {
+        "nombre": "Feria de Melilla (Fiestas Patronales de Nuestra Señora de la Victoria)",
+        "ambito": "Ciudad Autónoma de Melilla",
+        "reconocimiento": "Fiestas Patronales oficiales de la Ciudad Autónoma de Melilla (sin declaración estatal de Interés Turístico Nacional o Internacional en el BOE)",
+        "descripcion": "Gran cita festiva de finales de agosto y principios de septiembre en la explanada de San Lorenzo con casetas, actividades culturales y actos en honor a la Virgen de la Victoria.",
+        "fuente": "Ciudad Autónoma de Melilla",
+        "url_fuente": "https://www.melilla.es/melillaportal/contenedor.jsp?seccion=s_fact_d4_v1.jsp&contenido=45755&nivel=1400&tipo=2&evento=1"
+      },
+      "dato_curioso": {
+        "texto": "Melilla alberga el mayor conjunto de arquitectura modernista de África y el segundo de España tras Barcelona, impulsado desde 1909 por el arquitecto Enrique Nieto, formado en la órbita de Antoni Gaudí.",
+        "fuente": "Turismo de Melilla",
+        "url_fuente": "https://www.melillaturismo.com/descubre/arquitectura/"
+      }
+    }
+  ]
+}
