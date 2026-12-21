@@ -3,32 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mapa de España 3D — ficha de comunidad (ejemplo visual)</title>
+    <title>Ejemplo visual — ficha de comunidad</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
   </head>
-  <body>
-    <main class="demo">
-      <header class="demo__cabecera">
-        <h1>Mapa de España 3D — ficha de comunidad</h1>
-        <p>Base provisional visible en GitHub Pages (sin escena 3D todavía, pendiente de MiMo): ejemplo visual con datos ficticios de Navarra y Andalucía. Elige una comunidad y un estado para ver cómo se abre la página de papel y emergen los símbolos. Al pulsar de nuevo «Seleccionada» o «Con símbolos» la animación se repite.</p>
-      </header>
+  <body class="demo">
+    <header class="demo__cabecera">
+      <p class="demo__sello">Ejemplo visual · datos ficticios</p>
+      <h1 class="demo__titulo">Ficha de comunidad</h1>
+      <p class="demo__intro">Base provisional visible en GitHub Pages, sin escena 3D todavía (pendiente de MiMo). Elige Navarra o Andalucía y observa cómo la ficha se abre como una página de papel y los símbolos emergen en cascada. Con la carga lenta activa, la ficha pasa primero por el estado de carga.</p>
+    </header>
+    <main class="demo__libro">
       <section class="demo__controles" aria-label="Controles del ejemplo">
-        <fieldset>
-          <legend>Comunidad</legend>
-          <button type="button" id="btn-navarra" aria-pressed="true">Navarra</button>
-          <button type="button" id="btn-andalucia" aria-pressed="false">Andalucía</button>
-        </fieldset>
-        <fieldset>
-          <legend>Estado</legend>
-          <button type="button" id="btn-sin-seleccion" aria-pressed="false">Sin selección</button>
-          <button type="button" id="btn-cargando" aria-pressed="false">Cargando</button>
-          <button type="button" id="btn-seleccionada" aria-pressed="true">Seleccionada</button>
-          <button type="button" id="btn-con-simbolos" aria-pressed="false">Con símbolos</button>
-        </fieldset>
+        <div class="demo__grupo" role="group" aria-label="Comunidad">
+          <button type="button" id="btn-navarra">Navarra</button>
+          <button type="button" id="btn-andalucia">Andalucía</button>
+          <button type="button" id="btn-cerrar">Cerrar ficha</button>
+        </div>
+        <label class="demo__carga">
+          <input type="checkbox" id="carga-lenta" />
+          Simular carga lenta
+        </label>
       </section>
-      <div id="ficha" class="demo__ficha"></div>
+      <section class="demo__escena" aria-label="Página de papel con la ficha">
+        <div id="ficha" class="demo__ficha"></div>
+        <p id="estado-actual" class="demo__estado" role="status"></p>
+      </section>
     </main>
     <script type="module" src="/src/ficha/ejemplo/ejemplo.ts"></script>
   </body>
